@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T07:39:54.844Z",
+ "gerado_em": "2026-12-03T07:56:14.221Z",
  "total": 320,
  "tutoriais": {
   "/dashboard/management-dashboard": {
@@ -912,7 +912,7 @@
    "caminho": "Contabilidade › Ativos Garantidores x Provisões",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-17.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-17.jpg",
-   "duracao": 321.7
+   "duracao": 321.6
   },
   "/dashboard/sala-situacao-ans/ressarcimento-ciclo": {
    "id": "pan-05",
@@ -1560,7 +1560,7 @@
    "caminho": "Gestão Assistencial › Atenção Domiciliar (Home Care)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-34.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-34.jpg",
-   "duracao": 231.9
+   "duracao": 231.7
   },
   "/dashboard/sib-ans/movimentacoes": {
    "id": "ans-21",
