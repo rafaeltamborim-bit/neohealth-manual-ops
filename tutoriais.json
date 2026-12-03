@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-11-15T15:33:40.052Z",
- "total": 307,
+ "gerado_em": "2026-12-03T03:38:24.696Z",
+ "total": 309,
  "tutoriais": {
   "/dashboard/management-dashboard": {
    "id": "mgd-01",
@@ -1792,7 +1792,7 @@
    "caminho": "Atendimento › Volume de Atendimentos › Indicadores Assistenciais",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp.jpg",
-   "duracao": 233.5
+   "duracao": 249.7
   },
   "/dashboard/anahp/cirurgia": {
    "id": "his-anahp-cirurgia",
@@ -1800,7 +1800,7 @@
    "caminho": "Centro Cirúrgico › Produção Cirúrgica › Taxa de Cirurgia",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-cirurgia.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-cirurgia.jpg",
-   "duracao": 239.8
+   "duracao": 256.1
   },
   "/dashboard/centro-cirurgico": {
    "id": "his-centro-cirurgico",
@@ -1808,7 +1808,7 @@
    "caminho": "Centro Cirúrgico › Produção Cirúrgica › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico.jpg",
-   "duracao": 234.4
+   "duracao": 250.6
   },
   "/dashboard/altas-previstas/internados": {
    "id": "his-altas-previstas-internados",
@@ -1816,7 +1816,7 @@
    "caminho": "Gestão de Leitos › Altas Previstas › Internados Além da Previsão",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-altas-previstas-internados.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-altas-previstas-internados.jpg",
-   "duracao": 235.2
+   "duracao": 251.5
   },
   "/dashboard/altas-previstas": {
    "id": "his-altas-previstas",
@@ -1824,7 +1824,7 @@
    "caminho": "Gestão de Leitos › Altas Previstas › Previstas × Realizadas",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-altas-previstas.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-altas-previstas.jpg",
-   "duracao": 248.8
+   "duracao": 264.9
   },
   "/dashboard/anahp/giro-leito": {
    "id": "his-anahp-giro-leito",
@@ -1832,7 +1832,7 @@
    "caminho": "Gestão de Leitos › Eficiência de Leito › Giro e Intervalo de Substituição",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-giro-leito.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-giro-leito.jpg",
-   "duracao": 213.5
+   "duracao": 229.8
   },
   "/dashboard/anahp/ocupacao": {
    "id": "his-anahp-ocupacao",
@@ -1840,7 +1840,7 @@
    "caminho": "Gestão de Leitos › Eficiência de Leito › Taxa de Ocupação",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-ocupacao.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-ocupacao.jpg",
-   "duracao": 203.8
+   "duracao": 220.1
   },
   "/dashboard/anahp/catalogo": {
    "id": "his-anahp-catalogo",
@@ -1848,7 +1848,7 @@
    "caminho": "Qualidade Assistencial › Cobertura de Indicadores › Catálogo do BI",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-catalogo.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-catalogo.jpg",
-   "duracao": 342.9
+   "duracao": 359.2
   },
   "/dashboard/anahp/cobertura": {
    "id": "his-anahp-cobertura",
@@ -1856,7 +1856,7 @@
    "caminho": "Qualidade Assistencial › Cobertura de Indicadores › Cobertura ANAHP",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-cobertura.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-cobertura.jpg",
-   "duracao": 141.2
+   "duracao": 157.6
   },
   "/dashboard/anahp/mortalidade": {
    "id": "his-anahp-mortalidade",
@@ -1864,7 +1864,7 @@
    "caminho": "Qualidade Assistencial › Desfechos Clínicos › Mortalidade Institucional",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-mortalidade.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-mortalidade.jpg",
-   "duracao": 285.5
+   "duracao": 301.8
   },
   "/dashboard/anahp/mortalidade-operatoria": {
    "id": "his-anahp-mortalidade-operatoria",
@@ -1872,7 +1872,7 @@
    "caminho": "Qualidade Assistencial › Desfechos Clínicos › Mortalidade Operatória",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-mortalidade-operatoria.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-mortalidade-operatoria.jpg",
-   "duracao": 241.2
+   "duracao": 257.5
   },
   "/dashboard/anahp/permanencia": {
    "id": "his-anahp-permanencia",
@@ -1880,7 +1880,7 @@
    "caminho": "Gestão de Leitos › Eficiência de Leito › Média de Permanência",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-permanencia.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-permanencia.jpg",
-   "duracao": 285.9
+   "duracao": 302.2
   },
   "/dashboard/anahp/reinternacao": {
    "id": "his-anahp-reinternacao",
@@ -1888,7 +1888,7 @@
    "caminho": "Qualidade Assistencial › Desfechos Clínicos › Reinternação em 30 dias",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-reinternacao.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-reinternacao.jpg",
-   "duracao": 217.8
+   "duracao": 234.1
   },
   "/dashboard/anahp/residentes": {
    "id": "his-anahp-residentes",
@@ -1896,7 +1896,7 @@
    "caminho": "Gestão de Leitos › Eficiência de Leito › Pacientes Residentes",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-residentes.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-residentes.jpg",
-   "duracao": 264
+   "duracao": 280.3
   },
   "/dashboard/anahp/uti": {
    "id": "his-anahp-uti",
@@ -1904,7 +1904,7 @@
    "caminho": "Qualidade Assistencial › Desfechos Clínicos › Uso e Mortalidade em UTI",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-uti.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-uti.jpg",
-   "duracao": 304
+   "duracao": 320.4
   },
   "/dashboard/atendimentos/convenios": {
    "id": "his-atendimentos-convenios",
@@ -1912,7 +1912,7 @@
    "caminho": "Atendimento › Volume de Atendimentos › Por Convênio",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-atendimentos-convenios.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-atendimentos-convenios.jpg",
-   "duracao": 244.2
+   "duracao": 260.5
   },
   "/dashboard/atendimentos/fluxo": {
    "id": "his-atendimentos-fluxo",
@@ -1920,7 +1920,7 @@
    "caminho": "Atendimento › Volume de Atendimentos › Fluxo e Tipos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-atendimentos-fluxo.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-atendimentos-fluxo.jpg",
-   "duracao": 298.6
+   "duracao": 314.9
   },
   "/dashboard/censo-leitos": {
    "id": "his-censo-leitos",
@@ -1928,7 +1928,7 @@
    "caminho": "Gestão de Leitos › Censo de Leitos › Agora",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-censo-leitos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-censo-leitos.jpg",
-   "duracao": 251.6
+   "duracao": 267.8
   },
   "/dashboard/censo-leitos/bloqueios": {
    "id": "his-censo-leitos-bloqueios",
@@ -1936,7 +1936,7 @@
    "caminho": "Gestão de Leitos › Censo de Leitos › Bloqueios",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-censo-leitos-bloqueios.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-censo-leitos-bloqueios.jpg",
-   "duracao": 230.4
+   "duracao": 246.7
   },
   "/dashboard/censo-leitos/higienizacao": {
    "id": "his-censo-leitos-higienizacao",
@@ -1944,7 +1944,7 @@
    "caminho": "Gestão de Leitos › Censo de Leitos › Higienização e Liberação",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-censo-leitos-higienizacao.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-censo-leitos-higienizacao.jpg",
-   "duracao": 231.4
+   "duracao": 247.7
   },
   "/dashboard/censo-leitos/setores": {
    "id": "his-censo-leitos-setores",
@@ -1952,7 +1952,7 @@
    "caminho": "Gestão de Leitos › Censo de Leitos › Setores",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-censo-leitos-setores.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-censo-leitos-setores.jpg",
-   "duracao": 226.1
+   "duracao": 242.4
   },
   "/dashboard/centro-cirurgico/cancelamentos": {
    "id": "his-centro-cirurgico-cancelamentos",
@@ -1960,7 +1960,7 @@
    "caminho": "Centro Cirúrgico › Produção Cirúrgica › Cancelamentos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico-cancelamentos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico-cancelamentos.jpg",
-   "duracao": 236
+   "duracao": 252.4
   },
   "/dashboard/centro-cirurgico/cirurgias": {
    "id": "his-centro-cirurgico-cirurgias",
@@ -1968,7 +1968,7 @@
    "caminho": "Centro Cirúrgico › Produção Cirúrgica › Cirurgias",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico-cirurgias.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico-cirurgias.jpg",
-   "duracao": 192.9
+   "duracao": 209.2
   },
   "/dashboard/centro-cirurgico/cirurgioes": {
    "id": "his-centro-cirurgico-cirurgioes",
@@ -1976,7 +1976,7 @@
    "caminho": "Centro Cirúrgico › Produção Cirúrgica › Cirurgiões e Procedimentos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico-cirurgioes.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico-cirurgioes.jpg",
-   "duracao": 281
+   "duracao": 297.3
   },
   "/dashboard/centro-cirurgico/salas": {
    "id": "his-centro-cirurgico-salas",
@@ -1984,7 +1984,7 @@
    "caminho": "Centro Cirúrgico › Produção Cirúrgica › Salas e Tempos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico-salas.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-centro-cirurgico-salas.jpg",
-   "duracao": 237.2
+   "duracao": 253.5
   },
   "/dashboard/contas-paciente/competencia": {
    "id": "his-contas-paciente-competencia",
@@ -1992,7 +1992,7 @@
    "caminho": "Ciclo da Receita › Contas do Paciente › Contas por Competência",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-contas-paciente-competencia.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-contas-paciente-competencia.jpg",
-   "duracao": 248.3
+   "duracao": 264.7
   },
   "/dashboard/contas-paciente/pacientes": {
    "id": "his-contas-paciente-pacientes",
@@ -2000,7 +2000,7 @@
    "caminho": "Ciclo da Receita › Contas do Paciente › Por Paciente",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-contas-paciente-pacientes.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-contas-paciente-pacientes.jpg",
-   "duracao": 206.1
+   "duracao": 222.4
   },
   "/dashboard/contas-paciente/setores": {
    "id": "his-contas-paciente-setores",
@@ -2008,7 +2008,7 @@
    "caminho": "Ciclo da Receita › Contas do Paciente › Por Setor e Convênio",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-contas-paciente-setores.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-contas-paciente-setores.jpg",
-   "duracao": 260.6
+   "duracao": 276.9
   },
   "/dashboard/custos": {
    "id": "his-custos",
@@ -2016,7 +2016,7 @@
    "caminho": "Suprimentos e Custos › Custos › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos.jpg",
-   "duracao": 231.5
+   "duracao": 247.7
   },
   "/dashboard/custos/centros": {
    "id": "his-custos-centros",
@@ -2024,7 +2024,7 @@
    "caminho": "Suprimentos e Custos › Custos › Por Centro de Custo",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos-centros.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos-centros.jpg",
-   "duracao": 165.3
+   "duracao": 181.7
   },
   "/dashboard/custos/unitarios": {
    "id": "his-custos-unitarios",
@@ -2032,7 +2032,7 @@
    "caminho": "Suprimentos e Custos › Custos › Custo Unitário e Margem",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos-unitarios.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos-unitarios.jpg",
-   "duracao": 213.6
+   "duracao": 229.9
   },
   "/dashboard/diagnosticos": {
    "id": "his-diagnosticos",
@@ -2040,7 +2040,7 @@
    "caminho": "Qualidade Assistencial › Diagnósticos e Permanência › Permanência Esperada",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-diagnosticos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-diagnosticos.jpg",
-   "duracao": 284.4
+   "duracao": 300.5
   },
   "/dashboard/diagnosticos/evitaveis": {
    "id": "his-diagnosticos-evitaveis",
@@ -2048,7 +2048,7 @@
    "caminho": "Qualidade Assistencial › Diagnósticos e Permanência › Internações Evitáveis",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-diagnosticos-evitaveis.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-diagnosticos-evitaveis.jpg",
-   "duracao": 241.3
+   "duracao": 257.6
   },
   "/dashboard/exames": {
    "id": "his-exames",
@@ -2056,7 +2056,7 @@
    "caminho": "Atendimento › Exames e Procedimentos › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-exames.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-exames.jpg",
-   "duracao": 217.6
+   "duracao": 233.8
   },
   "/dashboard/exames/consultas": {
    "id": "his-exames-consultas",
@@ -2064,7 +2064,7 @@
    "caminho": "Atendimento › Exames e Procedimentos › Consultas",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-exames-consultas.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-exames-consultas.jpg",
-   "duracao": 238.9
+   "duracao": 255.2
   },
   "/dashboard/exames/laudos": {
    "id": "his-exames-laudos",
@@ -2072,7 +2072,7 @@
    "caminho": "Atendimento › Exames e Procedimentos › Laudos e Pendências",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-exames-laudos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-exames-laudos.jpg",
-   "duracao": 300.4
+   "duracao": 316.7
   },
   "/dashboard/exames/receita": {
    "id": "his-exames-receita",
@@ -2080,7 +2080,7 @@
    "caminho": "Atendimento › Exames e Procedimentos › Receita por Exame",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-exames-receita.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-exames-receita.jpg",
-   "duracao": 259.4
+   "duracao": 275.7
   },
   "/dashboard/faturamento-convenio": {
    "id": "his-faturamento-convenio",
@@ -2088,7 +2088,7 @@
    "caminho": "Ciclo da Receita › Faturamento por Convênio › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-convenio.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-convenio.jpg",
-   "duracao": 202.3
+   "duracao": 218.5
   },
   "/dashboard/faturamento-convenio/contabil": {
    "id": "his-faturamento-convenio-contabil",
@@ -2096,7 +2096,7 @@
    "caminho": "Ciclo da Receita › Faturamento por Convênio › Contábil",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-convenio-contabil.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-convenio-contabil.jpg",
-   "duracao": 212.1
+   "duracao": 228.4
   },
   "/dashboard/faturamento-convenio/convenios": {
    "id": "his-faturamento-convenio-convenios",
@@ -2104,7 +2104,7 @@
    "caminho": "Ciclo da Receita › Faturamento por Convênio › Convênios",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-convenio-convenios.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-convenio-convenios.jpg",
-   "duracao": 226.4
+   "duracao": 242.8
   },
   "/dashboard/faturamento-prestador": {
    "id": "his-faturamento-prestador",
@@ -2112,7 +2112,7 @@
    "caminho": "Ciclo da Receita › Faturamento por Prestador › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-prestador.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-prestador.jpg",
-   "duracao": 224.8
+   "duracao": 240.9
   },
   "/dashboard/faturamento-prestador/contas": {
    "id": "his-faturamento-prestador-contas",
@@ -2120,7 +2120,7 @@
    "caminho": "Ciclo da Receita › Faturamento por Prestador › Contas",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-prestador-contas.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-prestador-contas.jpg",
-   "duracao": 201.2
+   "duracao": 217.5
   },
   "/dashboard/faturamento-prestador/prestadores": {
    "id": "his-faturamento-prestador-prestadores",
@@ -2128,7 +2128,7 @@
    "caminho": "Ciclo da Receita › Faturamento por Prestador › Prestadores",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-prestador-prestadores.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-faturamento-prestador-prestadores.jpg",
-   "duracao": 216
+   "duracao": 232.4
   },
   "/dashboard/gestao-leitos": {
    "id": "his-gestao-leitos",
@@ -2136,7 +2136,7 @@
    "caminho": "Gestão de Leitos › Solicitações de Vaga › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos.jpg",
-   "duracao": 279.8
+   "duracao": 295.9
   },
   "/dashboard/gestao-leitos/fila": {
    "id": "his-gestao-leitos-fila",
@@ -2152,7 +2152,7 @@
    "caminho": "Gestão de Leitos › Solicitações de Vaga › Origem e Destino",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos-setores.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos-setores.jpg",
-   "duracao": 328
+   "duracao": 344.3
   },
   "/dashboard/gestao-leitos/solicitacoes": {
    "id": "his-gestao-leitos-solicitacoes",
@@ -2160,7 +2160,7 @@
    "caminho": "Gestão de Leitos › Solicitações de Vaga › Solicitações",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos-solicitacoes.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos-solicitacoes.jpg",
-   "duracao": 200.5
+   "duracao": 216.9
   },
   "/dashboard/gestao-leitos/tempos": {
    "id": "his-gestao-leitos-tempos",
@@ -2168,7 +2168,7 @@
    "caminho": "Gestão de Leitos › Solicitações de Vaga › Tempos de Espera",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos-tempos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos-tempos.jpg",
-   "duracao": 308.4
+   "duracao": 324.7
   },
   "/dashboard/glosas-recebimento": {
    "id": "his-glosas-recebimento",
@@ -2176,7 +2176,7 @@
    "caminho": "Ciclo da Receita › Glosas e Recebimento › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-glosas-recebimento.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-glosas-recebimento.jpg",
-   "duracao": 210.6
+   "duracao": 226.7
   },
   "/dashboard/glosas-recebimento/motivos": {
    "id": "his-glosas-recebimento-motivos",
@@ -2184,7 +2184,7 @@
    "caminho": "Ciclo da Receita › Glosas e Recebimento › Motivos de Glosa",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-glosas-recebimento-motivos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-glosas-recebimento-motivos.jpg",
-   "duracao": 256.6
+   "duracao": 272.9
   },
   "/dashboard/glosas-recebimento/recebimento": {
    "id": "his-glosas-recebimento-recebimento",
@@ -2192,7 +2192,7 @@
    "caminho": "Ciclo da Receita › Glosas e Recebimento › Prazo de Recebimento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-glosas-recebimento-recebimento.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-glosas-recebimento-recebimento.jpg",
-   "duracao": 205.6
+   "duracao": 221.9
   },
   "/dashboard/metas-planos": {
    "id": "his-metas-planos",
@@ -2200,7 +2200,7 @@
    "caminho": "Gestão e Estratégia › Metas e Planos › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-metas-planos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-metas-planos.jpg",
-   "duracao": 170.3
+   "duracao": 169.9
   },
   "/dashboard/metas-planos/planos": {
    "id": "his-metas-planos-planos",
@@ -2216,7 +2216,7 @@
    "caminho": "Suprimentos e Custos › Movimento de Estoque › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-movimento-estoque.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-movimento-estoque.jpg",
-   "duracao": 259
+   "duracao": 275.2
   },
   "/dashboard/movimento-estoque/conta-estoque": {
    "id": "his-movimento-estoque-conta-estoque",
@@ -2224,7 +2224,7 @@
    "caminho": "Suprimentos e Custos › Movimento de Estoque › Conta × Estoque",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-movimento-estoque-conta-estoque.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-movimento-estoque-conta-estoque.jpg",
-   "duracao": 302.3
+   "duracao": 318.6
   },
   "/dashboard/movimento-estoque/materiais": {
    "id": "his-movimento-estoque-materiais",
@@ -2232,7 +2232,7 @@
    "caminho": "Suprimentos e Custos › Movimento de Estoque › Materiais e Fornecedores",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-movimento-estoque-materiais.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-movimento-estoque-materiais.jpg",
-   "duracao": 248.3
+   "duracao": 264.6
   },
   "/dashboard/movimento-estoque/movimentos": {
    "id": "his-movimento-estoque-movimentos",
@@ -2240,7 +2240,7 @@
    "caminho": "Suprimentos e Custos › Movimento de Estoque › Movimentos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-movimento-estoque-movimentos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-movimento-estoque-movimentos.jpg",
-   "duracao": 188.9
+   "duracao": 205.2
   },
   "/dashboard/opme-consumo": {
    "id": "his-opme-consumo",
@@ -2248,7 +2248,7 @@
    "caminho": "Suprimentos e Custos › OPME e Consumo › OPME Utilizada",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-opme-consumo.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-opme-consumo.jpg",
-   "duracao": 262.8
+   "duracao": 278.9
   },
   "/dashboard/opme-consumo/divergencia": {
    "id": "his-opme-consumo-divergencia",
@@ -2256,7 +2256,7 @@
    "caminho": "Suprimentos e Custos › OPME e Consumo › Divergência e Perdas",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-opme-consumo-divergencia.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-opme-consumo-divergencia.jpg",
-   "duracao": 300.8
+   "duracao": 317.1
   },
   "/dashboard/opme-consumo/paciente": {
    "id": "his-opme-consumo-paciente",
@@ -2264,7 +2264,7 @@
    "caminho": "Suprimentos e Custos › OPME e Consumo › Consumo por Paciente",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-opme-consumo-paciente.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-opme-consumo-paciente.jpg",
-   "duracao": 247.3
+   "duracao": 263.6
   },
   "/dashboard/opme-consumo/previsto-realizado": {
    "id": "his-opme-consumo-previsto-realizado",
@@ -2272,7 +2272,7 @@
    "caminho": "Suprimentos e Custos › OPME e Consumo › Previsto × Realizado",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-opme-consumo-previsto-realizado.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-opme-consumo-previsto-realizado.jpg",
-   "duracao": 224.6
+   "duracao": 241
   },
   "/dashboard/previsoes": {
    "id": "his-previsoes",
@@ -2280,7 +2280,7 @@
    "caminho": "Gestão e Estratégia › Previsões › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-previsoes.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-previsoes.jpg",
-   "duracao": 210.6
+   "duracao": 226.7
   },
   "/dashboard/previsoes/ocupacao": {
    "id": "his-previsoes-ocupacao",
@@ -2288,7 +2288,7 @@
    "caminho": "Gestão e Estratégia › Previsões › Ocupação",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-previsoes-ocupacao.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-previsoes-ocupacao.jpg",
-   "duracao": 193.5
+   "duracao": 209.8
   },
   "/dashboard/previsoes/producao": {
    "id": "his-previsoes-producao",
@@ -2296,7 +2296,7 @@
    "caminho": "Gestão e Estratégia › Previsões › Produção e Valores",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-previsoes-producao.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-previsoes-producao.jpg",
-   "duracao": 194.3
+   "duracao": 210.6
   },
   "/dashboard/pronto-atendimento": {
    "id": "his-pronto-atendimento",
@@ -2304,7 +2304,7 @@
    "caminho": "Atendimento › Pronto Atendimento › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento.jpg",
-   "duracao": 238.8
+   "duracao": 255
   },
   "/dashboard/pronto-atendimento/atendimentos": {
    "id": "his-pronto-atendimento-atendimentos",
@@ -2312,7 +2312,7 @@
    "caminho": "Atendimento › Pronto Atendimento › Atendimentos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-atendimentos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-atendimentos.jpg",
-   "duracao": 198.8
+   "duracao": 215.1
   },
   "/dashboard/pronto-atendimento/classificacao": {
    "id": "his-pronto-atendimento-classificacao",
@@ -2320,7 +2320,7 @@
    "caminho": "Atendimento › Pronto Atendimento › Classificação de Risco",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-classificacao.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-classificacao.jpg",
-   "duracao": 250.5
+   "duracao": 266.8
   },
   "/dashboard/pronto-atendimento/fluxo": {
    "id": "his-pronto-atendimento-fluxo",
@@ -2328,7 +2328,7 @@
    "caminho": "Atendimento › Pronto Atendimento › Fluxo e Desfecho",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-fluxo.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-fluxo.jpg",
-   "duracao": 270
+   "duracao": 286.3
   },
   "/dashboard/pronto-atendimento/superlotacao": {
    "id": "his-pronto-atendimento-superlotacao",
@@ -2336,7 +2336,7 @@
    "caminho": "Atendimento › Pronto Atendimento › Superlotação",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-superlotacao.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-superlotacao.jpg",
-   "duracao": 174
+   "duracao": 190.4
   },
   "/dashboard/pronto-atendimento/tempos": {
    "id": "his-pronto-atendimento-tempos",
@@ -2344,7 +2344,7 @@
    "caminho": "Atendimento › Pronto Atendimento › Tempos de Espera",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-tempos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-pronto-atendimento-tempos.jpg",
-   "duracao": 262.2
+   "duracao": 278.5
   },
   "/dashboard/qualidade": {
    "id": "his-qualidade",
@@ -2352,7 +2352,7 @@
    "caminho": "Qualidade Assistencial › Segurança do Paciente › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-qualidade.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-qualidade.jpg",
-   "duracao": 203.6
+   "duracao": 219.7
   },
   "/dashboard/qualidade/eventos": {
    "id": "his-qualidade-eventos",
@@ -2360,7 +2360,7 @@
    "caminho": "Qualidade Assistencial › Segurança do Paciente › Eventos e Incidentes",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-qualidade-eventos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-qualidade-eventos.jpg",
-   "duracao": 248.8
+   "duracao": 265.1
   },
   "/dashboard/qualidade/infeccao": {
    "id": "his-qualidade-infeccao",
@@ -2368,7 +2368,7 @@
    "caminho": "Qualidade Assistencial › Segurança do Paciente › Infecções (IRAS)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-qualidade-infeccao.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-qualidade-infeccao.jpg",
-   "duracao": 251.7
+   "duracao": 268.1
   },
   "/dashboard/qualidade/mortalidade": {
    "id": "his-qualidade-mortalidade",
@@ -2376,7 +2376,7 @@
    "caminho": "Qualidade Assistencial › Segurança do Paciente › Mortalidade Ajustada",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-qualidade-mortalidade.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-qualidade-mortalidade.jpg",
-   "duracao": 228.6
+   "duracao": 244.9
   },
   "/dashboard/receita-perdas": {
    "id": "his-receita-perdas",
@@ -2384,7 +2384,7 @@
    "caminho": "Ciclo da Receita › Receita e Perdas › Prazo de Faturamento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-receita-perdas.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-receita-perdas.jpg",
-   "duracao": 260.1
+   "duracao": 276.3
   },
   "/dashboard/receita-perdas/diagnostico-centro": {
    "id": "his-receita-perdas-diagnostico-centro",
@@ -2392,7 +2392,7 @@
    "caminho": "Ciclo da Receita › Receita e Perdas › Custo por Diagnóstico e Centro",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-receita-perdas-diagnostico-centro.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-receita-perdas-diagnostico-centro.jpg",
-   "duracao": 225.9
+   "duracao": 242.2
   },
   "/dashboard/receita-perdas/leito-diaria": {
    "id": "his-receita-perdas-leito-diaria",
@@ -2400,7 +2400,7 @@
    "caminho": "Ciclo da Receita › Receita e Perdas › Receita por Leito e Diária",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-receita-perdas-leito-diaria.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-receita-perdas-leito-diaria.jpg",
-   "duracao": 221.1
+   "duracao": 237.4
   },
   "/dashboard/receita-perdas/perdas": {
    "id": "his-receita-perdas-perdas",
@@ -2408,7 +2408,7 @@
    "caminho": "Ciclo da Receita › Receita e Perdas › Perdas e Oportunidades",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-receita-perdas-perdas.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-receita-perdas-perdas.jpg",
-   "duracao": 252.2
+   "duracao": 268.5
   },
   "/dashboard/saldo-estoque": {
    "id": "his-saldo-estoque",
@@ -2416,7 +2416,7 @@
    "caminho": "Suprimentos e Custos › Saldo de Estoque › Posição",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque.jpg",
-   "duracao": 250
+   "duracao": 266.1
   },
   "/dashboard/saldo-estoque/giro": {
    "id": "his-saldo-estoque-giro",
@@ -2424,7 +2424,7 @@
    "caminho": "Suprimentos e Custos › Saldo de Estoque › Giro e Cobertura",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque-giro.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque-giro.jpg",
-   "duracao": 215.2
+   "duracao": 231.5
   },
   "/dashboard/saldo-estoque/perdas": {
    "id": "his-saldo-estoque-perdas",
@@ -2432,7 +2432,7 @@
    "caminho": "Suprimentos e Custos › Saldo de Estoque › Perdas e Vencimentos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque-perdas.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque-perdas.jpg",
-   "duracao": 233.5
+   "duracao": 249.8
   },
   "/dashboard/saldo-estoque/ruptura": {
    "id": "his-saldo-estoque-ruptura",
@@ -2440,7 +2440,7 @@
    "caminho": "Suprimentos e Custos › Saldo de Estoque › Ruptura",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque-ruptura.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque-ruptura.jpg",
-   "duracao": 209.3
+   "duracao": 225.7
   },
   "/dashboard/tempos-sala": {
    "id": "his-tempos-sala",
@@ -2448,7 +2448,7 @@
    "caminho": "Centro Cirúrgico › Tempos de Sala › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-tempos-sala.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-tempos-sala.jpg",
-   "duracao": 233.4
+   "duracao": 249.6
   },
   "/dashboard/tempos-sala/giro": {
    "id": "his-tempos-sala-giro",
@@ -2456,7 +2456,23 @@
    "caminho": "Centro Cirúrgico › Tempos de Sala › Giro e Utilização",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-tempos-sala-giro.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-tempos-sala-giro.jpg",
-   "duracao": 221.4
+   "duracao": 237.7
+  },
+  "/dashboard/contas-paciente": {
+   "id": "his-contas-paciente",
+   "titulo": "Esteira de Faturamento",
+   "caminho": "Ciclo da Receita › Contas do Paciente › Esteira de Faturamento",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-contas-paciente.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-contas-paciente.jpg",
+   "duracao": 217.6
+  },
+  "/dashboard/anahp/cesariana": {
+   "id": "his-anahp-cesariana",
+   "titulo": "Taxa de Cesariana",
+   "caminho": "Taxa de Cesariana",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-cesariana.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-cesariana.jpg",
+   "duracao": 234.6
   }
  }
 }
