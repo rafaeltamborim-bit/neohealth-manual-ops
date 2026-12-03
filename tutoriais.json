@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-03T08:40:23.205Z",
- "total": 345,
+ "gerado_em": "2026-12-03T08:50:47.249Z",
+ "total": 346,
  "tutoriais": {
   "/dashboard/management-dashboard": {
    "id": "mgd-01",
@@ -728,7 +728,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Inconsistências",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-30.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-30.jpg",
-   "duracao": 183.5
+   "duracao": 183.4
   },
   "/dashboard/monitoramento-tiss/producao": {
    "id": "ans-31",
@@ -2761,6 +2761,14 @@
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-32.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-32.jpg",
    "duracao": 338
+  },
+  "/dashboard/comercial/comissoes": {
+   "id": "cmc-02",
+   "titulo": "Comissões e Qualidade da Venda",
+   "caminho": "Comercial e Vendas › Comissões e Qualidade da Venda",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cmc-02.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cmc-02.jpg",
+   "duracao": 271.9
   }
  }
 }
