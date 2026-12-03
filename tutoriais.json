@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T03:38:24.696Z",
+ "gerado_em": "2026-12-03T06:05:03.457Z",
  "total": 309,
  "tutoriais": {
   "/dashboard/management-dashboard": {
@@ -8,7 +8,7 @@
    "caminho": "Painel de Gestão",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mgd-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mgd-01.jpg",
-   "duracao": 499.1
+   "duracao": 506.2
   },
   "/dashboard/subscricao/evolucao-sinistralidade": {
    "id": "sin-01",
@@ -24,7 +24,7 @@
    "caminho": "Gestão Assistencial › Risco de Subscrição › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-01.jpg",
-   "duracao": 332.7
+   "duracao": 339.8
   },
   "/dashboard/subscricao/frequencia-utilizacao": {
    "id": "ass-02",
@@ -40,7 +40,7 @@
    "caminho": "Início",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ini-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ini-01.jpg",
-   "duracao": 277.5
+   "duracao": 284.5
   },
   "/dashboard/glossario": {
    "id": "glo-01",
@@ -48,7 +48,7 @@
    "caminho": "Glossário › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/glo-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/glo-01.jpg",
-   "duracao": 196.4
+   "duracao": 203
   },
   "/dashboard/subscricao/ofensores-assistenciais": {
    "id": "ass-05",
@@ -56,7 +56,7 @@
    "caminho": "Gestão Assistencial › Risco de Subscrição › Ofensores Assistenciais",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-05.jpg",
-   "duracao": 340.9
+   "duracao": 348
   },
   "/dashboard/subscricao/evolucao-sinistralidade/previsao": {
    "id": "sin-08",
@@ -72,7 +72,7 @@
    "caminho": "Gestão Assistencial › Risco de Subscrição › Previsão da Produção",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-06.jpg",
-   "duracao": 225.8
+   "duracao": 232.9
   },
   "/dashboard/subscricao/vazamento-rede": {
    "id": "ass-07",
@@ -80,7 +80,7 @@
    "caminho": "Gestão Assistencial › Risco de Subscrição › Vazamento de Rede",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-07.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-07.jpg",
-   "duracao": 209.9
+   "duracao": 216.9
   },
   "/dashboard/subscricao/evolucao-sinistralidade/simulador-resultado": {
    "id": "sin-09",
@@ -96,7 +96,7 @@
    "caminho": "Gestão Assistencial › Alto Custo e Gestão de Caso",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-12.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-12.jpg",
-   "duracao": 293.1
+   "duracao": 299.7
   },
   "/dashboard/massa-beneficiarios/densidade-familiar": {
    "id": "ben-08",
@@ -104,7 +104,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Densidade Familiar",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-08.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-08.jpg",
-   "duracao": 174.1
+   "duracao": 180.7
   },
   "/dashboard/gestao-assistencial/saude-mental": {
    "id": "ass-25",
@@ -112,7 +112,7 @@
    "caminho": "Gestão Assistencial › Saúde Mental e Terapias (RN 541)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-25.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-25.jpg",
-   "duracao": 292.4
+   "duracao": 298.9
   },
   "/dashboard/subscricao/faixas-etarias": {
    "id": "ass-08",
@@ -120,7 +120,7 @@
    "caminho": "Gestão Assistencial › Risco de Subscrição › Subsídio Cruzado por Faixa Etária",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-08.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-08.jpg",
-   "duracao": 243.3
+   "duracao": 250.4
   },
   "/dashboard/subscricao/evolucao-sinistralidade/produtos": {
    "id": "sin-06",
@@ -136,7 +136,7 @@
    "caminho": "Gestão Assistencial › Partos: % de Cesárea (RN 368)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-26.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-26.jpg",
-   "duracao": 259.5
+   "duracao": 266.1
   },
   "/dashboard/subscricao/vcmh": {
    "id": "ass-09",
@@ -144,7 +144,7 @@
    "caminho": "Gestão Assistencial › Risco de Subscrição › VCMH Próprio",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-09.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-09.jpg",
-   "duracao": 221.3
+   "duracao": 228.4
   },
   "/dashboard/gestao-assistencial/opme": {
    "id": "ass-29",
@@ -152,7 +152,7 @@
    "caminho": "Gestão Assistencial › OPME e Insumos de Alto Custo",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-29.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-29.jpg",
-   "duracao": 276.4
+   "duracao": 283
   },
   "/dashboard/subscricao/dispersao-preco": {
    "id": "ass-10",
@@ -160,7 +160,7 @@
    "caminho": "Gestão Assistencial › Risco de Subscrição › Dispersão de Preço por Procedimento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-10.jpg",
-   "duracao": 226.8
+   "duracao": 233.9
   },
   "/dashboard/simulador-assistencial": {
    "id": "ass-13",
@@ -168,7 +168,7 @@
    "caminho": "Simuladores › Simulador Assistencial",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-13.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-13.jpg",
-   "duracao": 341.6
+   "duracao": 348.7
   },
   "/dashboard/subscricao/evolucao-sinistralidade/tipo-contratacao": {
    "id": "sin-02",
@@ -184,7 +184,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-01.jpg",
-   "duracao": 263.7
+   "duracao": 270.3
   },
   "/dashboard/massa-beneficiarios/envelhecimento": {
    "id": "ben-07",
@@ -192,7 +192,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Envelhecimento da Carteira",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-07.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-07.jpg",
-   "duracao": 181
+   "duracao": 187.6
   },
   "/dashboard/subscricao/evolucao-sinistralidade/faixa-etaria": {
    "id": "sin-03",
@@ -208,7 +208,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Sobrevivência e LTV das Coortes",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-09.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-09.jpg",
-   "duracao": 201.3
+   "duracao": 208.4
   },
   "/dashboard/gestao-assistencial/oncologia": {
    "id": "ass-30",
@@ -216,7 +216,7 @@
    "caminho": "Gestão Assistencial › Oncologia: Diagnóstico ao Tratamento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-30.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-30.jpg",
-   "duracao": 291
+   "duracao": 297.6
   },
   "/dashboard/subscricao/evolucao-sinistralidade/grupos-contratos": {
    "id": "sin-04",
@@ -232,7 +232,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Portabilidade de Carências (RN 438)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-10.jpg",
-   "duracao": 172.9
+   "duracao": 179.6
   },
   "/dashboard/gestao-assistencial/diabetes": {
    "id": "ass-32",
@@ -240,7 +240,7 @@
    "caminho": "Gestão Assistencial › Ciclo de Cuidado do Diabético",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-32.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-32.jpg",
-   "duracao": 270.2
+   "duracao": 276.8
   },
   "/dashboard/subscricao/evolucao-sinistralidade/contratos": {
    "id": "sin-05",
@@ -256,7 +256,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Carteira em Continuidade (arts. 30 e 31)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-11.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-11.jpg",
-   "duracao": 194.9
+   "duracao": 201.6
   },
   "/dashboard/massa-beneficiarios/perfil": {
    "id": "ben-03",
@@ -264,7 +264,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Perfil dos Beneficiários",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-03.jpg",
-   "duracao": 161.3
+   "duracao": 167.9
   },
   "/dashboard/subscricao/explorador-producao": {
    "id": "ass-03",
@@ -280,7 +280,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Municípios",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-04.jpg",
-   "duracao": 131.8
+   "duracao": 138.6
   },
   "/dashboard/subscricao/consultas-exames": {
    "id": "ass-04",
@@ -288,7 +288,7 @@
    "caminho": "Gestão Assistencial › Risco de Subscrição › Consultas e Exames",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-04.jpg",
-   "duracao": 276.2
+   "duracao": 283.3
   },
   "/dashboard/massa-beneficiarios/produtos": {
    "id": "ben-05",
@@ -296,7 +296,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Produtos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-05.jpg",
-   "duracao": 136.9
+   "duracao": 143.7
   },
   "/dashboard/massa-beneficiarios/grupos-contratos": {
    "id": "ben-02",
@@ -312,7 +312,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Beneficiários",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-06.jpg",
-   "duracao": 132.7
+   "duracao": 139.5
   },
   "/dashboard/gestao de glosas/por beneficiario": {
    "id": "ass-18",
@@ -320,7 +320,7 @@
    "caminho": "Gestão Assistencial › Gestão de Glosas › Por Beneficiário",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-18.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-18.jpg",
-   "duracao": 198.7
+   "duracao": 205.4
   },
   "/dashboard/gestao-assistencial/producao-medica": {
    "id": "ass-14",
@@ -328,7 +328,7 @@
    "caminho": "Gestão Assistencial › Produção Médica",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-14.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-14.jpg",
-   "duracao": 335.2
+   "duracao": 342.3
   },
   "/dashboard/gestao de glosas/dashboards": {
    "id": "ass-19",
@@ -336,7 +336,7 @@
    "caminho": "Gestão Assistencial › Gestão de Glosas › Dashboards",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-19.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-19.jpg",
-   "duracao": 142.4
+   "duracao": 149.6
   },
   "/dashboard/gestao de glosas/por prestador": {
    "id": "ass-16",
@@ -352,7 +352,7 @@
    "caminho": "Gestão de Atendimentos › Atendimentos › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-01.jpg",
-   "duracao": 289
+   "duracao": 295.6
   },
   "/dashboard/gestao-de-glosas/outliers": {
    "id": "ass-20",
@@ -360,7 +360,7 @@
    "caminho": "Gestão Assistencial › Gestão de Glosas › Outliers",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-20.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-20.jpg",
-   "duracao": 157
+   "duracao": 163.6
   },
   "/dashboard/gestao de glosas/por procedimento": {
    "id": "ass-17",
@@ -368,7 +368,7 @@
    "caminho": "Gestão Assistencial › Gestão de Glosas › Por Procedimento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-17.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-17.jpg",
-   "duracao": 191.4
+   "duracao": 198.1
   },
   "/dashboard/gestao-assistencial/pagamento-por-pacote": {
    "id": "ass-21",
@@ -376,7 +376,7 @@
    "caminho": "Gestão Assistencial › Análise de Pagamento por Pacote",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-21.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-21.jpg",
-   "duracao": 258
+   "duracao": 264.6
   },
   "/dashboard/gestao-rn-623": {
    "id": "ate-04",
@@ -384,7 +384,7 @@
    "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-04.jpg",
-   "duracao": 329.6
+   "duracao": 336.2
   },
   "/dashboard/gestao-assistencial/estratificacao-risco": {
    "id": "ass-11",
@@ -392,7 +392,7 @@
    "caminho": "Gestão Assistencial › Estratificação de Risco",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-11.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-11.jpg",
-   "duracao": 386.5
+   "duracao": 393
   },
   "/dashboard/gestao-rn-623/primeiro-atendimento": {
    "id": "ate-05",
@@ -400,7 +400,7 @@
    "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Resolvidos no 1º Atendimento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-05.jpg",
-   "duracao": 221.2
+   "duracao": 227.8
   },
   "/dashboard/gestao-rn-623/escalonados": {
    "id": "ate-06",
@@ -408,7 +408,7 @@
    "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Escalonados e Prazos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-06.jpg",
-   "duracao": 218.8
+   "duracao": 225.5
   },
   "/dashboard/movimentacao-beneficiarios": {
    "id": "ben-12",
@@ -416,7 +416,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Movimentação de Beneficiários › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-12.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-12.jpg",
-   "duracao": 362.4
+   "duracao": 369.4
   },
   "/dashboard/gestao-rn-623/detalhamento": {
    "id": "ate-08",
@@ -424,7 +424,7 @@
    "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Detalhamento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-08.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-08.jpg",
-   "duracao": 155.3
+   "duracao": 161.9
   },
   "/dashboard/movimentacao-beneficiarios/produtos": {
    "id": "ben-15",
@@ -432,7 +432,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Movimentação de Beneficiários › Produtos e Canais de Venda",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-15.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-15.jpg",
-   "duracao": 153.2
+   "duracao": 159.9
   },
   "/dashboard/gestao-rn-623/processos": {
    "id": "ate-10",
@@ -440,7 +440,7 @@
    "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Processos, NIPs e Reclamações",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-10.jpg",
-   "duracao": 151.6
+   "duracao": 158.4
   },
   "/dashboard/movimentacao-beneficiarios/perfil": {
    "id": "ben-16",
@@ -448,7 +448,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Movimentação de Beneficiários › Perfil dos Beneficiários",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-16.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-16.jpg",
-   "duracao": 149.5
+   "duracao": 156.1
   },
   "/dashboard/gestao-rn-623/canais-digitais": {
    "id": "ate-12",
@@ -456,7 +456,7 @@
    "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Canais Digitais",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-12.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-12.jpg",
-   "duracao": 168.6
+   "duracao": 175.2
   },
   "/dashboard/movimentacao-beneficiarios/permanencia": {
    "id": "ben-17",
@@ -464,7 +464,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Movimentação de Beneficiários › Permanência e Rotatividade",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-17.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-17.jpg",
-   "duracao": 155.4
+   "duracao": 162.2
   },
   "/dashboard/gestao-rn-623/ouvidoria": {
    "id": "ate-11",
@@ -472,7 +472,7 @@
    "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Ouvidoria (RN 323)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-11.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-11.jpg",
-   "duracao": 211.4
+   "duracao": 218
   },
   "/dashboard/movimentacao-beneficiarios/qualidade": {
    "id": "ben-18",
@@ -480,7 +480,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Movimentação de Beneficiários › Qualidade Movimentação",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-18.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-18.jpg",
-   "duracao": 229.4
+   "duracao": 236
   },
   "/dashboard/gestao-rn-623/memoria-calculo": {
    "id": "ate-09",
@@ -488,7 +488,7 @@
    "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Memória de Cálculo",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-09.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-09.jpg",
-   "duracao": 187.6
+   "duracao": 194.3
   },
   "/dashboard/movimentacao-beneficiarios/motivos": {
    "id": "ben-13",
@@ -504,7 +504,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Movimentação de Beneficiários › Contratos e Grupos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-14.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-14.jpg",
-   "duracao": 172.3
+   "duracao": 178.9
   },
   "/dashboard/gestao-rn-623/canais": {
    "id": "ate-07",
@@ -512,7 +512,7 @@
    "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Canais e Protocolos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-07.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-07.jpg",
-   "duracao": 168
+   "duracao": 174.8
   },
   "/dashboard/tratamento-ocorrencias": {
    "id": "ate-19",
@@ -520,7 +520,7 @@
    "caminho": "Gestão de Atendimentos › Tratamento de Ocorrências",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-19.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-19.jpg",
-   "duracao": 194.7
+   "duracao": 201.4
   },
   "/dashboard/regulacao-ans/rol-de-procedimentos": {
    "id": "ans-01",
@@ -528,7 +528,7 @@
    "caminho": "Gestão Obrigações ANS › Regulação ANS › Rol de Procedimentos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-01.jpg",
-   "duracao": 233.8
+   "duracao": 240.4
   },
   "/dashboard/sala-situacao-ans/glosa": {
    "id": "ans-17",
@@ -536,7 +536,7 @@
    "caminho": "Gestão Obrigações ANS › Sala de Situação ANS › Glosa × Painel ANS",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-17.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-17.jpg",
-   "duracao": 258.1
+   "duracao": 264.6
   },
   "/dashboard/regulacao-ans/dados-abertos": {
    "id": "ans-02",
@@ -544,7 +544,7 @@
    "caminho": "Gestão Obrigações ANS › Regulação ANS › Dados Abertos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-02.jpg",
-   "duracao": 148.5
+   "duracao": 155.2
   },
   "/dashboard/sala-situacao-ans/ressarcimento-iep": {
    "id": "ans-18",
@@ -552,7 +552,7 @@
    "caminho": "Gestão Obrigações ANS › Sala de Situação ANS › Ressarcimento — IEP e GRUs",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-18.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-18.jpg",
-   "duracao": 222.9
+   "duracao": 230
   },
   "/dashboard/gestao-idss": {
    "id": "ans-03",
@@ -560,7 +560,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-03.jpg",
-   "duracao": 189.1
+   "duracao": 197.7
   },
   "/dashboard/gestao-idss/idss": {
    "id": "ans-04",
@@ -568,7 +568,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS › IDSS",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-04.jpg",
-   "duracao": 167.3
+   "duracao": 174
   },
   "/dashboard/gestao-idss/comparativo": {
    "id": "ans-05",
@@ -576,7 +576,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS › Comparativo — Calculado × ANS",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-05.jpg",
-   "duracao": 244.5
+   "duracao": 251.6
   },
   "/dashboard/gestao-idss/plano-acao": {
    "id": "ans-06",
@@ -584,7 +584,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS › Plano de Ação",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-06.jpg",
-   "duracao": 274.3
+   "duracao": 280.8
   },
   "/dashboard/gestao-idss/idqs": {
    "id": "ans-07",
@@ -592,7 +592,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS › IDQS - Qualidade em Atenção à Saúde",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-07.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-07.jpg",
-   "duracao": 197.1
+   "duracao": 204.7
   },
   "/dashboard/gestao-idss/idga": {
    "id": "ans-08",
@@ -600,7 +600,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS › IDGA - Garantia de Acesso",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-08.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-08.jpg",
-   "duracao": 183.8
+   "duracao": 191.3
   },
   "/dashboard/gestao-idss/idsm": {
    "id": "ans-09",
@@ -608,7 +608,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS › IDSM - Sustentabilidade no Mercado",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-09.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-09.jpg",
-   "duracao": 195.4
+   "duracao": 203
   },
   "/dashboard/gestao-idss/idgr": {
    "id": "ans-10",
@@ -616,7 +616,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS › IDGR - Gestão de Processos e Regulação",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-10.jpg",
-   "duracao": 182.2
+   "duracao": 189.7
   },
   "/dashboard/sala-situacao-ans": {
    "id": "ans-13",
@@ -624,7 +624,7 @@
    "caminho": "Gestão Obrigações ANS › Sala de Situação ANS › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-13.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-13.jpg",
-   "duracao": 215.7
+   "duracao": 222.3
   },
   "/dashboard/sala-situacao-ans/carteira": {
    "id": "ans-14",
@@ -632,7 +632,7 @@
    "caminho": "Gestão Obrigações ANS › Sala de Situação ANS › Composição de Carteira",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-14.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-14.jpg",
-   "duracao": 280.5
+   "duracao": 287
   },
   "/dashboard/sala-situacao-ans/ressarcimento": {
    "id": "ans-15",
@@ -640,7 +640,7 @@
    "caminho": "Gestão Obrigações ANS › Sala de Situação ANS › Ressarcimento ao SUS",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-15.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-15.jpg",
-   "duracao": 272.2
+   "duracao": 278.7
   },
   "/dashboard/sala-situacao-ans/nip": {
    "id": "ans-16",
@@ -648,7 +648,7 @@
    "caminho": "Gestão Obrigações ANS › Sala de Situação ANS › Reclamações (NIP)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-16.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-16.jpg",
-   "duracao": 240.5
+   "duracao": 247.1
   },
   "/dashboard/sala-situacao-ans/garantia-atendimento": {
    "id": "ans-19",
@@ -656,7 +656,7 @@
    "caminho": "Gestão Obrigações ANS › Sala de Situação ANS › Garantia de Atendimento por Produto",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-19.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-19.jpg",
-   "duracao": 341.4
+   "duracao": 347.9
   },
   "/dashboard/sib-ans": {
    "id": "ans-20",
@@ -664,7 +664,7 @@
    "caminho": "Gestão Obrigações ANS › SIB ANS › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-20.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-20.jpg",
-   "duracao": 268.5
+   "duracao": 275.1
   },
   "/dashboard/sib-ans/rejeicoes": {
    "id": "ans-22",
@@ -672,7 +672,7 @@
    "caminho": "Gestão Obrigações ANS › SIB ANS › Rejeições da ANS",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-22.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-22.jpg",
-   "duracao": 221.7
+   "duracao": 228.3
   },
   "/dashboard/monitoramento-tiss": {
    "id": "ans-24",
@@ -680,7 +680,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-24.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-24.jpg",
-   "duracao": 319.2
+   "duracao": 326.3
   },
   "/dashboard/monitoramento-tiss/lotes": {
    "id": "ans-25",
@@ -688,7 +688,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Lotes e Arquivos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-25.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-25.jpg",
-   "duracao": 231.7
+   "duracao": 238.8
   },
   "/dashboard/monitoramento-tiss/retorno-ans": {
    "id": "ans-26",
@@ -704,7 +704,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Pendências de Reenvio",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-27.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-27.jpg",
-   "duracao": 206.4
+   "duracao": 213.1
   },
   "/dashboard/monitoramento-tiss/conciliacao-diops": {
    "id": "ans-28",
@@ -712,7 +712,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Conciliação com o DIOPS",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-28.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-28.jpg",
-   "duracao": 251.1
+   "duracao": 257.7
   },
   "/dashboard/monitoramento-tiss/critica-pre-envio": {
    "id": "ans-29",
@@ -720,7 +720,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Crítica de Pré-envio e CBO",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-29.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-29.jpg",
-   "duracao": 264.2
+   "duracao": 271.3
   },
   "/dashboard/monitoramento-tiss/inconsistencias": {
    "id": "ans-30",
@@ -728,7 +728,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Inconsistências",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-30.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-30.jpg",
-   "duracao": 176.4
+   "duracao": 183.5
   },
   "/dashboard/monitoramento-tiss/producao": {
    "id": "ans-31",
@@ -736,7 +736,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Produção Enviada",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-31.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-31.jpg",
-   "duracao": 213.3
+   "duracao": 219.8
   },
   "/dashboard/monitoramento-tiss/urgencia-emergencia": {
    "id": "ans-33",
@@ -744,7 +744,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Urgência e Emergência (IDSS 2.3)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-33.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-33.jpg",
-   "duracao": 268.1
+   "duracao": 275.2
   },
   "/dashboard/gestao-reajustes": {
    "id": "men-01",
@@ -752,7 +752,7 @@
    "caminho": "Gestão de Mensalidades › Gestão de Reajustes › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-01.jpg",
-   "duracao": 392
+   "duracao": 398.5
   },
   "/dashboard/gestao-reajustes/calendario": {
    "id": "men-03",
@@ -760,7 +760,7 @@
    "caminho": "Gestão de Mensalidades › Gestão de Reajustes › Calendário de Aniversários",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-03.jpg",
-   "duracao": 246.4
+   "duracao": 253
   },
   "/dashboard/gestao-reajustes/indices": {
    "id": "men-04",
@@ -768,7 +768,7 @@
    "caminho": "Gestão de Mensalidades › Gestão de Reajustes › Índices Aplicados",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-04.jpg",
-   "duracao": 267.9
+   "duracao": 274.4
   },
   "/dashboard/gestao-reajustes/coletivos": {
    "id": "men-05",
@@ -776,7 +776,7 @@
    "caminho": "Gestão de Mensalidades › Gestão de Reajustes › Contratos Coletivos (IDSS 3.6)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-05.jpg",
-   "duracao": 299.1
+   "duracao": 305.7
   },
   "/dashboard/mensalidades/dashboards": {
    "id": "men-09",
@@ -784,7 +784,7 @@
    "caminho": "Gestão de Mensalidades › Mensalidades › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-09.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-09.jpg",
-   "duracao": 362.7
+   "duracao": 369.8
   },
   "/dashboard/mensalidades/por-contrato": {
    "id": "men-10",
@@ -792,7 +792,7 @@
    "caminho": "Gestão de Mensalidades › Mensalidades › Por Contrato",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-10.jpg",
-   "duracao": 237.9
+   "duracao": 244.6
   },
   "/dashboard/mensalidades/por-grupo-contrato": {
    "id": "men-11",
@@ -800,7 +800,7 @@
    "caminho": "Gestão de Mensalidades › Mensalidades › Por Grupo de Contrato",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-11.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-11.jpg",
-   "duracao": 238.5
+   "duracao": 245.1
   },
   "/dashboard/mensalidades/por-item": {
    "id": "men-12",
@@ -808,7 +808,7 @@
    "caminho": "Gestão de Mensalidades › Mensalidades › Por Item de Mensalidade",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-12.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-12.jpg",
-   "duracao": 227.8
+   "duracao": 234.5
   },
   "/dashboard/mensalidades/por-beneficiario": {
    "id": "men-13",
@@ -816,7 +816,7 @@
    "caminho": "Gestão de Mensalidades › Mensalidades › Por Beneficiário",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-13.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-13.jpg",
-   "duracao": 217
+   "duracao": 223.7
   },
   "/dashboard/mensalidades/por-tipo-pessoa": {
    "id": "men-14",
@@ -824,7 +824,7 @@
    "caminho": "Gestão de Mensalidades › Mensalidades › Por Tipo de Pessoa",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-14.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-14.jpg",
-   "duracao": 237.1
+   "duracao": 243.7
   },
   "/dashboard/mensalidades/simulador-reajuste": {
    "id": "men-15",
@@ -840,7 +840,7 @@
    "caminho": "Contabilidade › RN 518 › Prontidão para Acreditação (RN 507)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-11.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-11.jpg",
-   "duracao": 258.4
+   "duracao": 265.4
   },
   "/dashboard/governanca-corporativa/algoritmos": {
    "id": "con-10",
@@ -848,7 +848,7 @@
    "caminho": "Contabilidade › RN 518 › Governança de Algoritmos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-10.jpg",
-   "duracao": 264.9
+   "duracao": 271.6
   },
   "/dashboard/sala-situacao-ans/precificacao": {
    "id": "pan-01",
@@ -856,7 +856,7 @@
    "caminho": "Painéis ANS › Preço x Mercado",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-01.jpg",
-   "duracao": 301.8
+   "duracao": 308.4
   },
   "/dashboard/contabilidade/peona-relatorio": {
    "id": "con-12",
@@ -864,7 +864,7 @@
    "caminho": "Contabilidade › PEONA — Relatório",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-12.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-12.jpg",
-   "duracao": 231.4
+   "duracao": 238.5
   },
   "/dashboard/contabilidade/ppsc": {
    "id": "con-13",
@@ -872,7 +872,7 @@
    "caminho": "Contabilidade › PPSC × Inadimplência",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-13.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-13.jpg",
-   "duracao": 254.6
+   "duracao": 261.2
   },
   "/dashboard/sala-situacao-ans/precificacao/composicao": {
    "id": "pan-02",
@@ -880,7 +880,7 @@
    "caminho": "Painéis ANS › Composição do Preço",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-02.jpg",
-   "duracao": 208
+   "duracao": 214.7
   },
   "/dashboard/contabilidade/pesl": {
    "id": "con-14",
@@ -888,7 +888,7 @@
    "caminho": "Contabilidade › PESL × Eventos Avisados",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-14.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-14.jpg",
-   "duracao": 210
+   "duracao": 217.1
   },
   "/dashboard/contabilidade/sinais-iris": {
    "id": "con-16",
@@ -896,7 +896,7 @@
    "caminho": "Contabilidade › Sinais de Tendência (IRIS)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-16.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-16.jpg",
-   "duracao": 218.2
+   "duracao": 224.9
   },
   "/dashboard/sala-situacao-ans/igr": {
    "id": "pan-04",
@@ -904,7 +904,7 @@
    "caminho": "Painéis ANS › IGR x Mercado",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-04.jpg",
-   "duracao": 284.8
+   "duracao": 291.8
   },
   "/dashboard/contabilidade/ativos-garantidores": {
    "id": "con-17",
@@ -912,7 +912,7 @@
    "caminho": "Contabilidade › Ativos Garantidores x Provisões",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-17.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-17.jpg",
-   "duracao": 314.6
+   "duracao": 321.7
   },
   "/dashboard/sala-situacao-ans/ressarcimento-ciclo": {
    "id": "pan-05",
@@ -920,7 +920,7 @@
    "caminho": "Painéis ANS › Ressarcimento - Ciclo",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-05.jpg",
-   "duracao": 231
+   "duracao": 238
   },
   "/dashboard/requisicoes-autorizacoes": {
    "id": "aut-01",
@@ -928,7 +928,7 @@
    "caminho": "Gestão de Autorizações › Requisições para Autorizações › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-01.jpg",
-   "duracao": 402.8
+   "duracao": 409.1
   },
   "/dashboard/sala-situacao-ans/promoprev": {
    "id": "pan-06",
@@ -936,7 +936,7 @@
    "caminho": "Painéis ANS › Promoção e Prevenção",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pan-06.jpg",
-   "duracao": 182.3
+   "duracao": 189.3
   },
   "/dashboard/autorizacoes/fila": {
    "id": "aut-09",
@@ -944,7 +944,7 @@
    "caminho": "Gestão de Autorizações › Fila de Análise",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-09.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-09.jpg",
-   "duracao": 278.6
+   "duracao": 285.7
   },
   "/dashboard/autorizacoes/auditoria-medica": {
    "id": "aut-10",
@@ -952,7 +952,7 @@
    "caminho": "Gestão de Autorizações › Auditoria Médica",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-10.jpg",
-   "duracao": 250.3
+   "duracao": 257.4
   },
   "/dashboard/intercambio": {
    "id": "int-01",
@@ -960,7 +960,7 @@
    "caminho": "Intercâmbio › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-01.jpg",
-   "duracao": 329.8
+   "duracao": 336.3
   },
   "/dashboard/autorizacoes/tempo-realizacao": {
    "id": "aut-14",
@@ -968,7 +968,7 @@
    "caminho": "Gestão de Autorizações › Tempo até a Realização (RN 566)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-14.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-14.jpg",
-   "duracao": 255.8
+   "duracao": 262.3
   },
   "/dashboard/titulos-pagar-receber": {
    "id": "fin-01",
@@ -984,7 +984,7 @@
    "caminho": "Gestão Financeira › Títulos a Pagar e a Receber › Títulos a Receber",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-02.jpg",
-   "duracao": 238.2
+   "duracao": 244.8
   },
   "/dashboard/intercambio/prestadores": {
    "id": "int-09",
@@ -992,7 +992,7 @@
    "caminho": "Intercâmbio › Prestadores Trocados (A400)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-09.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-09.jpg",
-   "duracao": 175.6
+   "duracao": 182.3
   },
   "/dashboard/financeiro/relatorio-cobranca": {
    "id": "fin-08",
@@ -1000,7 +1000,7 @@
    "caminho": "Gestão Financeira › Relatório de Cobrança",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-08.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-08.jpg",
-   "duracao": 288.5
+   "duracao": 295.1
   },
   "/dashboard/financeiro/safras": {
    "id": "fin-09",
@@ -1016,7 +1016,7 @@
    "caminho": "Intercâmbio › Beneficiários e Elegibilidade",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-10.jpg",
-   "duracao": 170.2
+   "duracao": 177.3
   },
   "/dashboard/prestadores-profissionais/especialidades": {
    "id": "pre-02",
@@ -1024,7 +1024,7 @@
    "caminho": "Prestadores x Profissionais › Especialidades",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-02.jpg",
-   "duracao": 192.5
+   "duracao": 199.5
   },
   "/dashboard/prestadores-profissionais/rede": {
    "id": "pre-03",
@@ -1032,7 +1032,7 @@
    "caminho": "Prestadores x Profissionais › Rede e Contratação",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-03.jpg",
-   "duracao": 262.8
+   "duracao": 269.9
   },
   "/dashboard/prestadores-profissionais/cobertura": {
    "id": "pre-04",
@@ -1040,7 +1040,7 @@
    "caminho": "Prestadores x Profissionais › Cobertura Geográfica",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-04.jpg",
-   "duracao": 180.6
+   "duracao": 187.6
   },
   "/dashboard/prestadores-profissionais/profissionais": {
    "id": "pre-05",
@@ -1048,7 +1048,7 @@
    "caminho": "Prestadores x Profissionais › Profissionais",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-05.jpg",
-   "duracao": 196.7
+   "duracao": 203.7
   },
   "/dashboard/prestadores-profissionais/detalhamento": {
    "id": "pre-06",
@@ -1088,7 +1088,7 @@
    "caminho": "Prestadores x Profissionais › Prazo de Pagamento ao Prestador",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-10.jpg",
-   "duracao": 241.4
+   "duracao": 248.5
   },
   "/dashboard/prestadores-profissionais/reajuste-efetivo": {
    "id": "pre-11",
@@ -1104,7 +1104,7 @@
    "caminho": "Prestadores x Profissionais › Modelos de Remuneração da Rede",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-12.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-12.jpg",
-   "duracao": 233.8
+   "duracao": 240.8
   },
   "/dashboard/gestao-reajustes/renovacao": {
    "id": "men-18",
@@ -1120,7 +1120,7 @@
    "caminho": "Contabilidade › Balancete",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-01.jpg",
-   "duracao": 181.9
+   "duracao": 188.9
   },
   "/dashboard/contabilidade/dre": {
    "id": "con-02",
@@ -1128,7 +1128,7 @@
    "caminho": "Contabilidade › Demonstrativo (DRE)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-02.jpg",
-   "duracao": 195
+   "duracao": 202.1
   },
   "/dashboard/contabilidade/dre-previsao": {
    "id": "con-03",
@@ -1136,7 +1136,7 @@
    "caminho": "Contabilidade › Previsão do DRE",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-03.jpg",
-   "duracao": 156.3
+   "duracao": 163
   },
   "/dashboard/contabilidade/dre-simulador": {
    "id": "con-04",
@@ -1144,7 +1144,7 @@
    "caminho": "Simuladores › Simulador DRE",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-04.jpg",
-   "duracao": 218.3
+   "duracao": 225.3
   },
   "/dashboard/contabilidade/peona": {
    "id": "con-05",
@@ -1152,7 +1152,7 @@
    "caminho": "Contabilidade › PEONA",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-05.jpg",
-   "duracao": 289.1
+   "duracao": 296.2
   },
   "/dashboard/governanca-corporativa/risco-subscricao": {
    "id": "con-07",
@@ -1160,7 +1160,7 @@
    "caminho": "Contabilidade › RN 518 › Anexo I — Risco de Subscrição",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-07.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-07.jpg",
-   "duracao": 279.9
+   "duracao": 287
   },
   "/dashboard/governanca-corporativa/contratos-coletivos": {
    "id": "con-08",
@@ -1168,7 +1168,7 @@
    "caminho": "Contabilidade › RN 518 › Anexo I — Contratos Coletivos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-08.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-08.jpg",
-   "duracao": 233.9
+   "duracao": 240.6
   },
   "/dashboard/financeiro/inadimplencia": {
    "id": "fin-06",
@@ -1176,7 +1176,7 @@
    "caminho": "Gestão Financeira › Inadimplência e Devedor Contumaz",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-06.jpg",
-   "duracao": 294.7
+   "duracao": 301.3
   },
   "/dashboard/financeiro/atrasos": {
    "id": "fin-07",
@@ -1184,7 +1184,7 @@
    "caminho": "Gestão Financeira › Dias de Atraso por Beneficiário",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-07.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-07.jpg",
-   "duracao": 218.4
+   "duracao": 225.1
   },
   "/dashboard/intercambio/cobranca-pagamento": {
    "id": "int-02",
@@ -1192,7 +1192,7 @@
    "caminho": "Intercâmbio › Contas e Cobrança (A500)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-02.jpg",
-   "duracao": 333.5
+   "duracao": 339.9
   },
   "/dashboard/intercambio/a-receber": {
    "id": "int-03",
@@ -1200,7 +1200,7 @@
    "caminho": "Intercâmbio › Intercâmbio a Receber",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-03.jpg",
-   "duracao": 279.1
+   "duracao": 285.5
   },
   "/dashboard/intercambio/a-pagar": {
    "id": "int-04",
@@ -1208,7 +1208,7 @@
    "caminho": "Intercâmbio › Intercâmbio a Pagar",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-04.jpg",
-   "duracao": 261.3
+   "duracao": 267.7
   },
   "/dashboard/intercambio/autorizacoes-itens": {
    "id": "int-06",
@@ -1216,7 +1216,7 @@
    "caminho": "Intercâmbio › Itens das Autorizações",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-06.jpg",
-   "duracao": 271.6
+   "duracao": 278.7
   },
   "/dashboard/governanca-corporativa/matriz-risco": {
    "id": "con-09",
@@ -1224,7 +1224,7 @@
    "caminho": "Contabilidade › RN 518 › Matriz de Risco Corporativo",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-09.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-09.jpg",
-   "duracao": 165.4
+   "duracao": 172.1
   },
   "/dashboard/contabilidade/resultado-operacional": {
    "id": "con-15",
@@ -1232,7 +1232,7 @@
    "caminho": "Contabilidade › Resultado Operacional e EBITDA",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-15.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-15.jpg",
-   "duracao": 225.9
+   "duracao": 232.5
   },
   "/dashboard/requisicoes-autorizacoes/procedimentos": {
    "id": "aut-02",
@@ -1240,7 +1240,7 @@
    "caminho": "Gestão de Autorizações › Requisições para Autorizações › Procedimentos e Materiais",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-02.jpg",
-   "duracao": 217.8
+   "duracao": 224.5
   },
   "/dashboard/requisicoes-autorizacoes/pendencias": {
    "id": "aut-03",
@@ -1248,7 +1248,7 @@
    "caminho": "Gestão de Autorizações › Requisições para Autorizações › Pendências e Execução",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-03.jpg",
-   "duracao": 203.6
+   "duracao": 210.2
   },
   "/dashboard/requisicoes-autorizacoes/prestadores": {
    "id": "aut-04",
@@ -1256,7 +1256,7 @@
    "caminho": "Gestão de Autorizações › Requisições para Autorizações › Prestadores e Solicitantes",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-04.jpg",
-   "duracao": 248.1
+   "duracao": 254.6
   },
   "/dashboard/requisicoes-autorizacoes/beneficiarios": {
    "id": "aut-05",
@@ -1264,7 +1264,7 @@
    "caminho": "Gestão de Autorizações › Requisições para Autorizações › Beneficiários e Contratos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-05.jpg",
-   "duracao": 231.7
+   "duracao": 238.2
   },
   "/dashboard/requisicoes-autorizacoes/glosas": {
    "id": "aut-06",
@@ -1272,7 +1272,7 @@
    "caminho": "Gestão de Autorizações › Requisições para Autorizações › Glosas e Ocorrências",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-06.jpg",
-   "duracao": 260.8
+   "duracao": 267.4
   },
   "/dashboard/requisicoes-autorizacoes/usuarios": {
    "id": "aut-07",
@@ -1280,7 +1280,7 @@
    "caminho": "Gestão de Autorizações › Requisições para Autorizações › Auditoria e Usuários",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-07.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-07.jpg",
-   "duracao": 208.3
+   "duracao": 214.9
   },
   "/dashboard/requisicoes-autorizacoes/detalhamento": {
    "id": "aut-08",
@@ -1288,7 +1288,7 @@
    "caminho": "Gestão de Autorizações › Requisições para Autorizações › Detalhamento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-08.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-08.jpg",
-   "duracao": 227.2
+   "duracao": 233.8
   },
   "/dashboard/gestao-autorizacoes/glosa-autorizado": {
    "id": "aut-13",
@@ -1296,7 +1296,7 @@
    "caminho": "Gestão de Autorizações › Glosa do Autorizado",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-13.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-13.jpg",
-   "duracao": 191.8
+   "duracao": 198.4
   },
   "/dashboard/autorizacoes/integridade-pagamento": {
    "id": "aut-16",
@@ -1304,7 +1304,7 @@
    "caminho": "Gestão de Autorizações › Integridade do Pagamento (Conta × Autorização)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-16.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-16.jpg",
-   "duracao": 279.7
+   "duracao": 286.2
   },
   "/dashboard/sala-situacao-ans/mapa-assistencial": {
    "id": "pan-03",
@@ -1320,7 +1320,7 @@
    "caminho": "Prestadores x Profissionais › Honorário Médico por Especialidade",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-13.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-13.jpg",
-   "duracao": 263.3
+   "duracao": 270.3
   },
   "/dashboard/intercambio/autorizacoes": {
    "id": "int-05",
@@ -1328,7 +1328,7 @@
    "caminho": "Intercâmbio › Autorizações de Intercâmbio",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-05.jpg",
-   "duracao": 259.5
+   "duracao": 266
   },
   "/dashboard/gestao-reajustes/aplicacao": {
    "id": "men-02",
@@ -1336,7 +1336,7 @@
    "caminho": "Gestão de Mensalidades › Gestão de Reajustes › Aplicação e Pendências",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-02.jpg",
-   "duracao": 229.6
+   "duracao": 236.2
   },
   "/dashboard/gestao-reajustes/detalhamento": {
    "id": "men-06",
@@ -1344,7 +1344,7 @@
    "caminho": "Gestão de Mensalidades › Gestão de Reajustes › Detalhamento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-06.jpg",
-   "duracao": 156.3
+   "duracao": 163
   },
   "/dashboard/gestao-reajustes/auditoria": {
    "id": "men-07",
@@ -1352,7 +1352,7 @@
    "caminho": "Gestão de Mensalidades › Gestão de Reajustes › Auditoria de Reajustes",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-07.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-07.jpg",
-   "duracao": 201.7
+   "duracao": 208.3
   },
   "/dashboard/gestao-reajustes/benchmark-rpc": {
    "id": "men-08",
@@ -1360,7 +1360,7 @@
    "caminho": "Gestão de Mensalidades › Gestão de Reajustes › Benchmark de Reajuste x Mercado (RPC)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-08.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-08.jpg",
-   "duracao": 173.5
+   "duracao": 180.5
   },
   "/dashboard/mensalidades/inconsistencias": {
    "id": "men-16",
@@ -1368,7 +1368,7 @@
    "caminho": "Gestão de Mensalidades › Mensalidades › Inconsistências de Cobrança",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-16.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-16.jpg",
-   "duracao": 266.2
+   "duracao": 272.8
   },
   "/dashboard/gestao-reajustes/agrupamento": {
    "id": "men-17",
@@ -1376,7 +1376,7 @@
    "caminho": "Gestão de Mensalidades › Gestão de Reajustes › Agrupamento de Contratos (menos de 30 vidas)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-17.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/men-17.jpg",
-   "duracao": 219.4
+   "duracao": 226
   },
   "/dashboard/central-chamados/dashboard": {
    "id": "cha-01",
@@ -1384,7 +1384,7 @@
    "caminho": "Central de Chamados › Dashboard",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-01.jpg",
-   "duracao": 180.9
+   "duracao": 188.3
   },
   "/dashboard/central-chamados/fila": {
    "id": "cha-03",
@@ -1392,7 +1392,7 @@
    "caminho": "Central de Chamados › Fila de Atendimento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-03.jpg",
-   "duracao": 153.9
+   "duracao": 161
   },
   "/dashboard/central-chamados/indicadores": {
    "id": "cha-04",
@@ -1400,7 +1400,7 @@
    "caminho": "Central de Chamados › Indicadores",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-04.jpg",
-   "duracao": 166
+   "duracao": 173.3
   },
   "/dashboard/movimentacao-beneficiarios/detalhamento": {
    "id": "ben-19",
@@ -1408,7 +1408,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Movimentação de Beneficiários › Detalhamento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-19.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-19.jpg",
-   "duracao": 224.1
+   "duracao": 230.7
   },
   "/dashboard/massa-beneficiarios/selecao-risco": {
    "id": "ben-20",
@@ -1416,7 +1416,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Seleção de Risco por Canal",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-20.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-20.jpg",
-   "duracao": 234
+   "duracao": 241.1
   },
   "/dashboard/gestao-atendimentos/beneficiarios": {
    "id": "ate-02",
@@ -1424,7 +1424,7 @@
    "caminho": "Gestão de Atendimentos › Atendimentos › Beneficiários",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-02.jpg",
-   "duracao": 236.8
+   "duracao": 243.4
   },
   "/dashboard/gestao-atendimentos/resumo-ano": {
    "id": "ate-03",
@@ -1432,7 +1432,7 @@
    "caminho": "Gestão de Atendimentos › Atendimentos › Resumo por Ano",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-03.jpg",
-   "duracao": 195.6
+   "duracao": 202.2
   },
   "/dashboard/gestao-agendas": {
    "id": "ate-13",
@@ -1440,7 +1440,7 @@
    "caminho": "Gestão de Atendimentos › Gestão de Agendas › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-13.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-13.jpg",
-   "duracao": 201.4
+   "duracao": 208
   },
   "/dashboard/gestao-agendas/profissionais": {
    "id": "ate-14",
@@ -1448,7 +1448,7 @@
    "caminho": "Gestão de Atendimentos › Gestão de Agendas › Produtividade dos Profissionais",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-14.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-14.jpg",
-   "duracao": 159.5
+   "duracao": 166.2
   },
   "/dashboard/gestao-agendas/especialidades": {
    "id": "ate-15",
@@ -1456,7 +1456,7 @@
    "caminho": "Gestão de Atendimentos › Gestão de Agendas › Especialidades",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-15.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-15.jpg",
-   "duracao": 161.7
+   "duracao": 168.4
   },
   "/dashboard/gestao-agendas/confirmacoes": {
    "id": "ate-16",
@@ -1464,7 +1464,7 @@
    "caminho": "Gestão de Atendimentos › Gestão de Agendas › Confirmações e Faltas",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-16.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-16.jpg",
-   "duracao": 166.3
+   "duracao": 173
   },
   "/dashboard/gestao-agendas/pacientes": {
    "id": "ate-17",
@@ -1472,7 +1472,7 @@
    "caminho": "Gestão de Atendimentos › Gestão de Agendas › Perfil dos Pacientes",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-17.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-17.jpg",
-   "duracao": 153
+   "duracao": 159.6
   },
   "/dashboard/gestao-agendas/detalhamento": {
    "id": "ate-18",
@@ -1480,7 +1480,7 @@
    "caminho": "Gestão de Atendimentos › Gestão de Agendas › Detalhamento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-18.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ate-18.jpg",
-   "duracao": 149.8
+   "duracao": 156.5
   },
   "/dashboard/gestao-idss/capital-regulatorio": {
    "id": "ans-11",
@@ -1488,7 +1488,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS › Capital Regulatório",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-11.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-11.jpg",
-   "duracao": 246
+   "duracao": 252.6
   },
   "/dashboard/monitoramento-tiss/guias": {
    "id": "ans-32",
@@ -1496,7 +1496,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Guias do Lote",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-32.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-32.jpg",
-   "duracao": 185.8
+   "duracao": 192.4
   },
   "/dashboard/gestao-assistencial/icsap": {
    "id": "ass-22",
@@ -1504,7 +1504,7 @@
    "caminho": "Gestão Assistencial › Internações Sensíveis à Atenção Primária (ICSAP)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-22.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-22.jpg",
-   "duracao": 201.6
+   "duracao": 208.3
   },
   "/dashboard/gestao-assistencial/utilizacao-hospitalar": {
    "id": "ass-23",
@@ -1512,7 +1512,7 @@
    "caminho": "Gestão Assistencial › Utilização Hospitalar da Carteira",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-23.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-23.jpg",
-   "duracao": 228.2
+   "duracao": 234.7
   },
   "/dashboard/gestao-assistencial/reinternacao": {
    "id": "ass-24",
@@ -1520,7 +1520,7 @@
    "caminho": "Gestão Assistencial › Reinternação em 30 Dias (Carteira)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-24.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-24.jpg",
-   "duracao": 212.4
+   "duracao": 219
   },
   "/dashboard/gestao-assistencial/pronto-socorro": {
    "id": "ass-27",
@@ -1528,7 +1528,7 @@
    "caminho": "Gestão Assistencial › Uso de Pronto-Socorro",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-27.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-27.jpg",
-   "duracao": 245.7
+   "duracao": 252.3
   },
   "/dashboard/gestao-assistencial/casemix": {
    "id": "ass-28",
@@ -1536,7 +1536,7 @@
    "caminho": "Gestão Assistencial › Custo por Internação Ajustado (case-mix)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-28.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-28.jpg",
-   "duracao": 230.2
+   "duracao": 236.8
   },
   "/dashboard/gestao-assistencial/fim-de-vida": {
    "id": "ass-31",
@@ -1544,7 +1544,7 @@
    "caminho": "Gestão Assistencial › Cuidado no Fim da Vida (Earle)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-31.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-31.jpg",
-   "duracao": 238
+   "duracao": 244.5
   },
   "/dashboard/gestao-assistencial/aps-continuidade": {
    "id": "ass-33",
@@ -1552,7 +1552,7 @@
    "caminho": "Gestão Assistencial › Vínculo e Continuidade do Cuidado (APS)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-33.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-33.jpg",
-   "duracao": 213.4
+   "duracao": 220
   },
   "/dashboard/gestao-assistencial/home-care": {
    "id": "ass-34",
@@ -1560,7 +1560,7 @@
    "caminho": "Gestão Assistencial › Atenção Domiciliar (Home Care)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-34.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-34.jpg",
-   "duracao": 224.3
+   "duracao": 231.9
   },
   "/dashboard/sib-ans/movimentacoes": {
    "id": "ans-21",
@@ -1568,7 +1568,7 @@
    "caminho": "Gestão Obrigações ANS › SIB ANS › Movimentações",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-21.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-21.jpg",
-   "duracao": 182.9
+   "duracao": 189.6
   },
   "/dashboard/sib-ans/conferencia-ans": {
    "id": "ans-23",
@@ -1584,7 +1584,7 @@
    "caminho": "Central de Chamados › Meus Chamados",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-02.jpg",
-   "duracao": 133.8
+   "duracao": 140.5
   },
   "/dashboard/gestao-idss/configuracoes": {
    "id": "ans-12",
@@ -1592,7 +1592,7 @@
    "caminho": "Gestão Obrigações ANS › Gestão de IDSS › Configurações",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-12.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-12.jpg",
-   "duracao": 212.9
+   "duracao": 220
   },
   "/dashboard/autorizacoes/negativas": {
    "id": "aut-15",
@@ -1600,7 +1600,7 @@
    "caminho": "Gestão de Autorizações › Negativas de Cobertura por Motivo",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-15.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-15.jpg",
-   "duracao": 281.2
+   "duracao": 287.8
   },
   "/dashboard/titulos-pagar-receber/a-pagar": {
    "id": "fin-03",
@@ -1608,7 +1608,7 @@
    "caminho": "Gestão Financeira › Títulos a Pagar e a Receber › Títulos a Pagar",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-03.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-03.jpg",
-   "duracao": 222.5
+   "duracao": 229.1
   },
   "/dashboard/autorizacoes/fraude": {
    "id": "aut-11",
@@ -1616,7 +1616,7 @@
    "caminho": "Gestão de Autorizações › Uso fora Padrão",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-11.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-11.jpg",
-   "duracao": 245.1
+   "duracao": 252.1
   },
   "/dashboard/titulos-pagar-receber/vencimentos": {
    "id": "fin-04",
@@ -1624,7 +1624,7 @@
    "caminho": "Gestão Financeira › Títulos a Pagar e a Receber › Vencimentos e Inadimplência",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-04.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-04.jpg",
-   "duracao": 212.9
+   "duracao": 220
   },
   "/dashboard/titulos-pagar-receber/detalhamento": {
    "id": "fin-05",
@@ -1632,7 +1632,7 @@
    "caminho": "Gestão Financeira › Títulos a Pagar e a Receber › Detalhamento",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-05.jpg",
-   "duracao": 191.9
+   "duracao": 199
   },
   "/dashboard/governanca-corporativa/anexo-iv": {
    "id": "con-06",
@@ -1640,7 +1640,7 @@
    "caminho": "Contabilidade › RN 518 › Anexo IV — Indicadores",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-06.jpg",
-   "duracao": 234
+   "duracao": 240.6
   },
   "/dashboard/prestadores-profissionais": {
    "id": "pre-01",
@@ -1648,7 +1648,7 @@
    "caminho": "Prestadores x Profissionais › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-01.jpg",
-   "duracao": 266.3
+   "duracao": 273.4
   },
   "/dashboard/intercambio/glosas": {
    "id": "int-07",
@@ -1664,7 +1664,7 @@
    "caminho": "Intercâmbio › Movimentação PTU (A100 a A1350)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-08.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-08.jpg",
-   "duracao": 200.2
+   "duracao": 207.2
   },
   "/dashboard/autorizacoes/prazos": {
    "id": "aut-12",
@@ -1672,7 +1672,7 @@
    "caminho": "Gestão de Autorizações › Prazos de Autorização (RN 566 e 623)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-12.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-12.jpg",
-   "duracao": 270.5
+   "duracao": 277.1
   },
   "/dashboard/intercambio/indicadores": {
    "id": "int-11",
@@ -1680,7 +1680,7 @@
    "caminho": "Intercâmbio › Indicadores do Intercâmbio",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-11.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-11.jpg",
-   "duracao": 185.1
+   "duracao": 191.7
   },
   "/dashboard/subscricao/evolucao-sinistralidade/beneficiarios": {
    "id": "sin-07",
@@ -1696,7 +1696,7 @@
    "caminho": "Cockpit Executivo",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/coc-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/coc-01.jpg",
-   "duracao": 491.6
+   "duracao": 498.7
   },
   "/dashboard/gestao-de-glosas/sugestao-glosas": {
    "id": "ass-35",
@@ -1704,7 +1704,7 @@
    "caminho": "Gestão de Glosas › Glosas de Contas Médicas › Sugestão de Glosas na Rede",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-35.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-35.jpg",
-   "duracao": 688.9
+   "duracao": 696
   },
   "/dashboard/informacoes-saude": {
    "id": "sau-01",
@@ -1720,7 +1720,7 @@
    "caminho": "Evolução da Sinistralidade › Projetado x Real",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sin-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sin-10.jpg",
-   "duracao": 249.1
+   "duracao": 256.2
   },
   "/dashboard/central-chamados/configuracoes": {
    "id": "cha-05",
@@ -1728,7 +1728,7 @@
    "caminho": "Central de Chamados › Configurações",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cha-05.jpg",
-   "duracao": 242.4
+   "duracao": 249.5
   },
   "/dashboard/informacoes-saude/beneficiarios": {
    "id": "sau-02",
@@ -1768,7 +1768,7 @@
    "caminho": "Achados",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ach-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ach-01.jpg",
-   "duracao": 493.5
+   "duracao": 500.6
   },
   "/dashboard/movimentacao-beneficiarios/migracoes": {
    "id": "ben-21",
@@ -1776,7 +1776,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Movimentação de Beneficiários › Migração de Beneficiários",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-21.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-21.jpg",
-   "duracao": 370.6
+   "duracao": 377.7
   },
   "/admin/sso": {
    "id": "adm-01",
@@ -1784,7 +1784,7 @@
    "caminho": "Administração › Login Corporativo (SSO)",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/adm-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/adm-01.jpg",
-   "duracao": 635.9
+   "duracao": 643
   },
   "/dashboard/anahp": {
    "id": "his-anahp",
