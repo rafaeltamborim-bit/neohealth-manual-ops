@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T06:05:03.457Z",
+ "gerado_em": "2026-12-03T06:28:32.839Z",
  "total": 309,
  "tutoriais": {
   "/dashboard/management-dashboard": {
@@ -1792,7 +1792,7 @@
    "caminho": "Atendimento › Volume de Atendimentos › Indicadores Assistenciais",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp.jpg",
-   "duracao": 249.7
+   "duracao": 249.5
   },
   "/dashboard/anahp/cirurgia": {
    "id": "his-anahp-cirurgia",
@@ -1848,7 +1848,7 @@
    "caminho": "Qualidade Assistencial › Cobertura de Indicadores › Catálogo do BI",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-catalogo.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-catalogo.jpg",
-   "duracao": 359.2
+   "duracao": 359.3
   },
   "/dashboard/anahp/cobertura": {
    "id": "his-anahp-cobertura",
@@ -1856,7 +1856,7 @@
    "caminho": "Qualidade Assistencial › Cobertura de Indicadores › Cobertura ANAHP",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-cobertura.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-anahp-cobertura.jpg",
-   "duracao": 157.6
+   "duracao": 157.8
   },
   "/dashboard/anahp/mortalidade": {
    "id": "his-anahp-mortalidade",
@@ -2016,7 +2016,7 @@
    "caminho": "Suprimentos e Custos › Custos › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos.jpg",
-   "duracao": 247.7
+   "duracao": 247.6
   },
   "/dashboard/custos/centros": {
    "id": "his-custos-centros",
@@ -2024,7 +2024,7 @@
    "caminho": "Suprimentos e Custos › Custos › Por Centro de Custo",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos-centros.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-custos-centros.jpg",
-   "duracao": 181.7
+   "duracao": 181.6
   },
   "/dashboard/custos/unitarios": {
    "id": "his-custos-unitarios",
@@ -2144,7 +2144,7 @@
    "caminho": "Gestão de Leitos › Solicitações de Vaga › Fila Atual",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos-fila.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos-fila.jpg",
-   "duracao": 232.1
+   "duracao": 248.5
   },
   "/dashboard/gestao-leitos/setores": {
    "id": "his-gestao-leitos-setores",
