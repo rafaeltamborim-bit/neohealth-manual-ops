@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-03T08:08:28.712Z",
- "total": 320,
+ "gerado_em": "2026-12-03T08:26:17.011Z",
+ "total": 343,
  "tutoriais": {
   "/dashboard/management-dashboard": {
    "id": "mgd-01",
@@ -696,7 +696,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Retorno da ANS",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-26.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-26.jpg",
-   "duracao": 209.9
+   "duracao": 210
   },
   "/dashboard/monitoramento-tiss/pendencias": {
    "id": "ans-27",
@@ -952,7 +952,7 @@
    "caminho": "Gestão de Autorizações › Auditoria Médica",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-10.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-10.jpg",
-   "duracao": 257.4
+   "duracao": 257.5
   },
   "/dashboard/intercambio": {
    "id": "int-01",
@@ -1160,7 +1160,7 @@
    "caminho": "Contabilidade › RN 518 › Anexo I — Risco de Subscrição",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-07.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-07.jpg",
-   "duracao": 287
+   "duracao": 286.9
   },
   "/dashboard/governanca-corporativa/contratos-coletivos": {
    "id": "con-08",
@@ -2561,6 +2561,190 @@
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-20.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-20.jpg",
    "duracao": 309.8
+  },
+  "/dashboard/benchmarking-nacional": {
+   "id": "bnc-01",
+   "titulo": "Benchmarking Nacional",
+   "caminho": "Benchmarking Nacional",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/bnc-01.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/bnc-01.jpg",
+   "duracao": 369.8
+  },
+  "/dashboard/benchmarking-nacional/pares-automaticos": {
+   "id": "bnc-02",
+   "titulo": "Benchmarking por Pares (Automático)",
+   "caminho": "Benchmarking por Pares (Automático)",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/bnc-02.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/bnc-02.jpg",
+   "duracao": 269.8
+  },
+  "/dashboard/subscricao/precificacao-propria": {
+   "id": "ass-36",
+   "titulo": "Precificação Própria",
+   "caminho": "Gestão Assistencial › Risco de Subscrição › Precificação Própria (Nota Técnica)",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-36.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-36.jpg",
+   "duracao": 303.6
+  },
+  "/dashboard/gestao-rn-623/judicializacao": {
+   "id": "rn6-20",
+   "titulo": "Judicialização e Custo de Liminar",
+   "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Judicialização e Custo de Liminar",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/rn6-20.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/rn6-20.jpg",
+   "duracao": 283.6
+  },
+  "/dashboard/gestao-rn-623/radar-nip": {
+   "id": "rn6-21",
+   "titulo": "Radar de NIP e Judicialização",
+   "caminho": "Gestão de Atendimentos › Gestão da RN 623 › Radar de NIP e Judicialização",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/rn6-21.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/rn6-21.jpg",
+   "duracao": 256.1
+  },
+  "/dashboard/gestao-de-glosas/auditoria-contas": {
+   "id": "gct-20",
+   "titulo": "Auditoria de Contas (pré-pagamento)",
+   "caminho": "Gestão de Glosas › Auditoria de Contas (pré-pagamento)",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/gct-20.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/gct-20.jpg",
+   "duracao": 330.9
+  },
+  "/dashboard/gestao-de-glosas/fwa": {
+   "id": "gct-21",
+   "titulo": "Fraude, Desperdício e Abuso (FWA)",
+   "caminho": "Gestão de Glosas › Fraude, Desperdício e Abuso (FWA)",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/gct-21.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/gct-21.jpg",
+   "duracao": 319.1
+  },
+  "/dashboard/gestao-de-glosas/glosa-madura": {
+   "id": "gct-23",
+   "titulo": "Glosa Madura e Estoque de Recurso",
+   "caminho": "Gestão de Glosas › Glosa Madura e Estoque de Recurso",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/gct-23.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/gct-23.jpg",
+   "duracao": 334.3
+  },
+  "/dashboard/projecao-caixa": {
+   "id": "fin-10",
+   "titulo": "Projeção de Caixa",
+   "caminho": "Gestão Financeira › Projeção de Caixa",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-10.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/fin-10.jpg",
+   "duracao": 328
+  },
+  "/dashboard/regulacao-ans/biblioteca-ans": {
+   "id": "reg-20",
+   "titulo": "Biblioteca Regulatória ANS",
+   "caminho": "Gestão Obrigações ANS › Regulação ANS › Biblioteca Regulatória ANS",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/reg-20.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/reg-20.jpg",
+   "duracao": 247.6
+  },
+  "/dashboard/regulacao-ans/oportunidade-regulatoria": {
+   "id": "reg-22",
+   "titulo": "Oportunidade Regulatória",
+   "caminho": "Gestão Obrigações ANS › Regulação ANS › Oportunidade Regulatória",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/reg-22.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/reg-22.jpg",
+   "duracao": 235.9
+  },
+  "/dashboard/regulacao-ans/risco-regulatorio": {
+   "id": "reg-23",
+   "titulo": "Risco Regulatório",
+   "caminho": "Gestão Obrigações ANS › Regulação ANS › Risco Regulatório",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/reg-23.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/reg-23.jpg",
+   "duracao": 249.6
+  },
+  "/dashboard/sala-situacao-ans/reembolso-financeiro": {
+   "id": "sit-20",
+   "titulo": "Reembolso: Valor, Glosa e Concentração",
+   "caminho": "Gestão Obrigações ANS › Sala de Situação ANS › Reembolso: Valor, Glosa e Concentração",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sit-20.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sit-20.jpg",
+   "duracao": 307.5
+  },
+  "/dashboard/sala-situacao-ans/reembolso-prazo": {
+   "id": "sit-21",
+   "titulo": "Reembolso: Prazo Legal (30 dias)",
+   "caminho": "Gestão Obrigações ANS › Sala de Situação ANS › Reembolso: Prazo Legal (30 dias)",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sit-21.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sit-21.jpg",
+   "duracao": 321.2
+  },
+  "/dashboard/inteligencia-mercado/panorama": {
+   "id": "mkt-01",
+   "titulo": "Panorama por Município",
+   "caminho": "Inteligência de Mercado › Panorama por Município",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-01.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-01.jpg",
+   "duracao": 314.8
+  },
+  "/dashboard/inteligencia-mercado/potencial": {
+   "id": "mkt-02",
+   "titulo": "Potencial de Prospecção",
+   "caminho": "Inteligência de Mercado › Potencial de Prospecção",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-02.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-02.jpg",
+   "duracao": 234
+  },
+  "/dashboard/inteligencia-mercado/faixa-etaria": {
+   "id": "mkt-03",
+   "titulo": "Prospecção por Faixa Etária",
+   "caminho": "Inteligência de Mercado › Prospecção por Faixa Etária",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-03.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-03.jpg",
+   "duracao": 201.1
+  },
+  "/dashboard/inteligencia-mercado/tipo-contratacao": {
+   "id": "mkt-04",
+   "titulo": "Prospecção por Tipo de Contratação",
+   "caminho": "Inteligência de Mercado › Prospecção por Tipo de Contratação",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-04.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-04.jpg",
+   "duracao": 190.4
+  },
+  "/dashboard/inteligencia-mercado/oportunidades": {
+   "id": "mkt-06",
+   "titulo": "Lista de Oportunidades",
+   "caminho": "Inteligência de Mercado › Lista de Oportunidades",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-06.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-06.jpg",
+   "duracao": 192.7
+  },
+  "/dashboard/memorando-do-dia": {
+   "id": "mem-01",
+   "titulo": "Memorando do Dia",
+   "caminho": "Memorando do Dia",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mem-01.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mem-01.jpg",
+   "duracao": 335.5
+  },
+  "/dashboard/oportunidades-melhoria": {
+   "id": "oml-01",
+   "titulo": "Oportunidades de Melhoria",
+   "caminho": "Oportunidades de Melhoria",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/oml-01.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/oml-01.jpg",
+   "duracao": 321.3
+  },
+  "/dashboard/sala-situacao-ans/igr?aba=setor": {
+   "id": "reg-21",
+   "titulo": "IGR x Mercado: Setor, Ranking, Porte e Região",
+   "caminho": "Painéis ANS › IGR x Mercado › Setor: Ranking, Porte e Região",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/reg-21.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/reg-21.jpg",
+   "duracao": 210
+  },
+  "/dashboard/prestadores-profissionais/suficiencia-rede": {
+   "id": "pre-20",
+   "titulo": "Suficiência de Rede e Distância de Acesso",
+   "caminho": "Prestadores x Profissionais › Suficiência de Rede e Distância",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-20.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-20.jpg",
+   "duracao": 312.6
   }
  }
 }
