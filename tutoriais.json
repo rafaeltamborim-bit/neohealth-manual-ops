@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T07:56:14.221Z",
+ "gerado_em": "2026-12-03T08:08:28.712Z",
  "total": 320,
  "tutoriais": {
   "/dashboard/management-dashboard": {
@@ -680,7 +680,7 @@
    "caminho": "Gestão Obrigações ANS › Monitoramento TISS › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-24.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ans-24.jpg",
-   "duracao": 326.3
+   "duracao": 326.2
   },
   "/dashboard/monitoramento-tiss/lotes": {
    "id": "ans-25",
