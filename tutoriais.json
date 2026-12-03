@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-03T09:26:47.670Z",
- "total": 347,
+ "gerado_em": "2026-12-03T12:36:12.076Z",
+ "total": 348,
  "tutoriais": {
   "/dashboard/management-dashboard": {
    "id": "mgd-01",
@@ -2777,6 +2777,14 @@
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cmc-01.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cmc-01.jpg",
    "duracao": 322.7
+  },
+  "/dashboard/inteligencia-mercado/concorrencia": {
+   "id": "mkt-05",
+   "titulo": "Concorrência",
+   "caminho": "Inteligência de Mercado › Concorrência",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-05.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/mkt-05.jpg",
+   "duracao": 223.3
   }
  }
 }
