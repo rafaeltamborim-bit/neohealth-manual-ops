@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-03T08:50:47.249Z",
- "total": 346,
+ "gerado_em": "2026-12-03T09:00:56.600Z",
+ "total": 347,
  "tutoriais": {
   "/dashboard/management-dashboard": {
    "id": "mgd-01",
@@ -2769,6 +2769,14 @@
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cmc-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cmc-02.jpg",
    "duracao": 271.9
+  },
+  "/dashboard/comercial/funil": {
+   "id": "cmc-01",
+   "titulo": "Funil de Vendas",
+   "caminho": "Comercial e Vendas › Funil de Vendas",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cmc-01.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/cmc-01.jpg",
+   "duracao": 322.7
   }
  }
 }
