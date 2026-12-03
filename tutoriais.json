@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T07:09:32.259Z",
+ "gerado_em": "2026-12-03T07:28:20.629Z",
  "total": 315,
  "tutoriais": {
   "/dashboard/management-dashboard": {
@@ -2136,7 +2136,7 @@
    "caminho": "Gestão de Leitos › Solicitações de Vaga › Visão Geral",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-gestao-leitos.jpg",
-   "duracao": 295.9
+   "duracao": 296
   },
   "/dashboard/gestao-leitos/fila": {
    "id": "his-gestao-leitos-fila",
@@ -2432,7 +2432,7 @@
    "caminho": "Suprimentos e Custos › Saldo de Estoque › Perdas e Vencimentos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque-perdas.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/his-saldo-estoque-perdas.jpg",
-   "duracao": 249.8
+   "duracao": 249.6
   },
   "/dashboard/saldo-estoque/ruptura": {
    "id": "his-saldo-estoque-ruptura",
