@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-03T07:28:20.629Z",
- "total": 315,
+ "gerado_em": "2026-12-03T07:39:54.844Z",
+ "total": 320,
  "tutoriais": {
   "/dashboard/management-dashboard": {
    "id": "mgd-01",
@@ -248,7 +248,7 @@
    "caminho": "Evolução da Sinistralidade › Contratos",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sin-05.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sin-05.jpg",
-   "duracao": 233.4
+   "duracao": 240.4
   },
   "/dashboard/massa-beneficiarios/continuidade": {
    "id": "ben-11",
@@ -328,7 +328,7 @@
    "caminho": "Gestão Assistencial › Produção Médica",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-14.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-14.jpg",
-   "duracao": 342.3
+   "duracao": 342.2
   },
   "/dashboard/gestao de glosas/dashboards": {
    "id": "ass-19",
@@ -496,7 +496,7 @@
    "caminho": "Gestão de Contratos e Beneficiários › Movimentação de Beneficiários › Motivos de Entrada e Saída",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-13.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-13.jpg",
-   "duracao": 242.4
+   "duracao": 249.5
   },
   "/dashboard/movimentacao-beneficiarios/contratos": {
    "id": "ben-14",
@@ -1216,7 +1216,7 @@
    "caminho": "Intercâmbio › Itens das Autorizações",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-06.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/int-06.jpg",
-   "duracao": 278.7
+   "duracao": 278.8
   },
   "/dashboard/governanca-corporativa/matriz-risco": {
    "id": "con-09",
@@ -2521,6 +2521,46 @@
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sim-02.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sim-02.jpg",
    "duracao": 312.3
+  },
+  "/dashboard/contabilidade/peona-metodologia": {
+   "id": "con-19",
+   "titulo": "PEONA — Metodologia Própria",
+   "caminho": "Contabilidade › PEONA — Metodologia Própria",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-19.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/con-19.jpg",
+   "duracao": 344.5
+  },
+  "/dashboard/subscricao/evolucao-sinistralidade/diagnostico": {
+   "id": "sin-11",
+   "titulo": "Diagnóstico de Variação",
+   "caminho": "Evolução da Sinistralidade › Diagnóstico de Variação",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sin-11.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/sin-11.jpg",
+   "duracao": 401.3
+  },
+  "/dashboard/gestao-assistencial/assistencia-farmaceutica": {
+   "id": "ass-40",
+   "titulo": "Assistência Farmacêutica e Alto Custo",
+   "caminho": "Gestão Assistencial › Assistência Farmacêutica e Alto Custo",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-40.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-40.jpg",
+   "duracao": 298.9
+  },
+  "/dashboard/gestao-assistencial/gestao-casos": {
+   "id": "ass-42",
+   "titulo": "Gestão de Casos (Score de Risco)",
+   "caminho": "Gestão Assistencial › Gestão de Casos (Score de Risco)",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-42.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ass-42.jpg",
+   "duracao": 327.8
+  },
+  "/dashboard/autorizacoes/inteligente": {
+   "id": "aut-20",
+   "titulo": "Autorização Inteligente",
+   "caminho": "Gestão de Autorizações › Autorização Inteligente",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-20.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-20.jpg",
+   "duracao": 309.8
   }
  }
 }
