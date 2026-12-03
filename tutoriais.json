@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-03T08:26:17.011Z",
- "total": 343,
+ "gerado_em": "2026-12-03T08:28:30.385Z",
+ "total": 345,
  "tutoriais": {
   "/dashboard/management-dashboard": {
    "id": "mgd-01",
@@ -1616,7 +1616,7 @@
    "caminho": "Gestão de Autorizações › Uso fora Padrão",
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-11.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/aut-11.jpg",
-   "duracao": 252.1
+   "duracao": 252.2
   },
   "/dashboard/titulos-pagar-receber/vencimentos": {
    "id": "fin-04",
@@ -2745,6 +2745,22 @@
    "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-20.mp4",
    "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/pre-20.jpg",
    "duracao": 312.6
+  },
+  "/dashboard/massa-beneficiarios/custo-entrada": {
+   "id": "ben-30",
+   "titulo": "Custo de Entrada (Carência, CPT e Portabilidade)",
+   "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Custo de Entrada (Carência, CPT e Portabilidade)",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-30.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-30.jpg",
+   "duracao": 331.9
+  },
+  "/dashboard/massa-beneficiarios/propensao-cancelamento": {
+   "id": "ben-32",
+   "titulo": "Propensão a Cancelar (Contratos Coletivos)",
+   "caminho": "Gestão de Contratos e Beneficiários › Massa de Beneficiários › Propensão a Cancelar (Contratos Coletivos)",
+   "video": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-32.mp4",
+   "capa": "https://github.com/rafaeltamborim-bit/neohealth-manual-ops/releases/download/manual/ben-32.jpg",
+   "duracao": 338
   }
  }
 }
